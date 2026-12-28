@@ -100,10 +100,15 @@ All APKs are signed with the same key. Its certificate SHA-256 is
 
 ## Update
 
-Download the new APK and **install it over the old one**. Your sources, sign-ins, favorites and watch progress are kept.
+Kastl 1.5.1 and newer updates itself: open **Settings → Update app**, see what is new and start the update. Android then asks you to confirm the installation. The first time, it may also ask you to allow Kastl to install apps.
+
+Kastl looks for a new version at most once a day and only shows a hint. You can switch that off.
+
+**Coming from 1.5.0 or older?** Update by hand once: download the new APK and [install it](#install) over the old one.
+
+Your sources, sign-ins, favorites and watch progress are kept.
 
 - **Don't uninstall first.** That deletes all app data, including backups stored in the app.
-- The **Check for Updates** button in version 1.5.0 does not work ("No public release found"). Look [here](https://github.com/MajorBobAUT/Kastl-Android-TV/releases) for new versions. With a GitHub account, **Watch → Custom → Releases** notifies you.
 - Android does not install an older version over a newer one.
 
 ## First steps
@@ -171,12 +176,6 @@ Many IPTV accounts allow only one connection at a time. Stop playback on other d
 <summary><strong>No posters or descriptions</strong></summary>
 
 Add a TMDB API key under <strong>Settings → Accounts &amp; Metadata</strong>.
-</details>
-
-<details>
-<summary><strong>"No public release found" when checking for updates</strong></summary>
-
-This is expected in version 1.5.0. <a href="#update">Update by hand.</a>
 </details>
 
 <details>

@@ -15,7 +15,7 @@ The script and the JNI bridge are under the [MIT licence](LICENSE).
 
 Each release with libmpv APKs comes with `kastl-native-sources-<version>.tar`: the unmodified upstream source archives of every component built by the script, the script and the bridge. The script downloads the same versions from the upstream projects. No source files are patched; for FFmpeg the script only changes the generated `ffbuild/config.mak`, so that the library names carry no version suffix, which Android requires.
 
-The FFmpeg libraries in version 1.5.0 report their version as `cfe9c8c`. FFmpeg takes that text from the git checkout it happens to be built in; the source is the n9.1 release.
+The FFmpeg libraries in version 1.5.1 report their version as `cfe9c8c`. FFmpeg takes that text from the git checkout it happens to be built in; the source is the n9.1 release.
 
 ## Rebuilding
 
@@ -46,7 +46,7 @@ Android loads the libraries from inside the APK, so you make your own copy of th
 
 ```bash
 # 1. Put your libraries into a folder lib/<abi>/ next to the APK, for example lib/arm64-v8a/libavcodec.so
-cp kastl-tv-v1.5.0-libmpv-arm64-v8a.apk kastl-own.apk
+cp kastl-tv-v1.5.1-libmpv-arm64-v8a.apk kastl-own.apk
 
 # 2. Replace them inside the copy, uncompressed (-0)
 zip -0 kastl-own.apk lib/arm64-v8a/*.so

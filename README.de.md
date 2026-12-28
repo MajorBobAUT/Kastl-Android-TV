@@ -100,10 +100,15 @@ Alle APKs sind mit demselben Schlüssel signiert. Der SHA-256-Wert des Zertifika
 
 ## Aktualisieren
 
-Lade die neue APK und **installiere sie über die alte**. Quellen, Anmeldungen, Favoriten und Fortschritt bleiben erhalten.
+Kastl ab Version 1.5.1 aktualisiert sich selbst: Öffne **Einstellungen → App aktualisieren**, sieh dir an, was neu ist, und starte das Update. Android fragt dich dann, ob du installieren willst. Beim ersten Mal musst du Kastl vielleicht noch erlauben, Apps zu installieren.
+
+Kastl sucht höchstens einmal am Tag nach einer neuen Version und zeigt nur einen Hinweis. Das kannst du ausschalten.
+
+**Du hast 1.5.0 oder älter?** Dann aktualisiere einmal von Hand: Lade die neue APK und [installiere sie](#installieren) über die alte.
+
+Quellen, Anmeldungen, Favoriten und Fortschritt bleiben erhalten.
 
 - **Vorher nicht deinstallieren.** Dabei gehen alle App-Daten verloren, auch die in der App gespeicherten Backups.
-- **Nach Updates suchen** funktioniert in Version 1.5.0 nicht („Kein öffentliches Release gefunden“). Neue Versionen findest du [hier](https://github.com/MajorBobAUT/Kastl-Android-TV/releases). Mit einem GitHub-Konto kannst du dich über **Watch → Custom → Releases** benachrichtigen lassen.
 - Android installiert keine ältere Version über eine neuere.
 
 ## Erste Schritte
@@ -171,12 +176,6 @@ Viele IPTV-Zugänge erlauben nur eine Verbindung gleichzeitig. Beende die Wieder
 <summary><strong>Keine Poster oder Beschreibungen</strong></summary>
 
 Trage unter <strong>Einstellungen → Konten &amp; Metadaten</strong> einen TMDB-API-Key ein.
-</details>
-
-<details>
-<summary><strong>„Kein öffentliches Release gefunden“ bei der Update-Suche</strong></summary>
-
-Das ist in Version 1.5.0 so. <a href="#aktualisieren">Aktualisiere von Hand.</a>
 </details>
 
 <details>

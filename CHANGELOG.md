@@ -1,8 +1,15 @@
 # What's new
 
-Versions before 1.5.0 are listed for completeness; they are not offered for download here.
+Versions before 1.5.1 are listed for completeness; they are not offered for download here.
 
-## 1.5.0 — first public download
+## 1.5.1 — first public download
+
+**Updates from inside the app**
+- **Update app** in the settings shows your version, what is new, and installs the update. Android asks you to confirm.
+- Kastl looks for a new version at most once a day and only shows a hint. You can switch this off.
+- Coming from 1.5.0 or older, install 1.5.1 by hand once. Your data is kept.
+
+## 1.5.0
 
 **Settings and home screen**
 - Settings are grouped under your profile card, and each entry shows its current value. Rarely needed options moved to "Advanced" pages.

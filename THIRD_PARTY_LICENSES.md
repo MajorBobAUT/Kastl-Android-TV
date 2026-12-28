@@ -2,7 +2,7 @@
 
 Kastl for Android TV is © 2026 and free to use. It contains the open-source components below. Each keeps its own licence; nothing on this page or elsewhere in this repository limits the rights those licences give you.
 
-The list describes version 1.5.0.
+The list describes version 1.5.1.
 
 ## Native libraries under the LGPL
 

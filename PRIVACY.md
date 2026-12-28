@@ -45,13 +45,15 @@ Kastl contains no API keys. These services are contacted only if you set them up
 - **Speed test** (only when you start it, under Settings → Streams): downloads test data from Cloudflare (`speed.cloudflare.com`) and can measure a recent stream from your own server. [Cloudflare privacy policy](https://www.cloudflare.com/privacypolicy/)
 - **Trailers:** YouTube trailers open in an installed app such as YouTube or SmartTube, whose privacy policy applies ([Google](https://policies.google.com/privacy)). Trailer files offered by your sources play inside Kastl.
 
-## 5. Update check
+## 5. App updates (GitHub)
 
-Kastl never checks for updates on its own.
+Kastl updates itself from this public repository, [`MajorBobAUT/Kastl-Android-TV`](https://github.com/MajorBobAUT/Kastl-Android-TV). It asks GitHub without any sign-in or token.
 
-Version 1.5.0 has a **Check for Updates** button under Settings → Help & Info. When you press it, the app asks GitHub (`api.github.com`) for the latest release of its source code project. That project is private, so GitHub answers "not found" and the app shows that no public release is available. Nothing is downloaded or installed. The request contains your IP address, the app's name and version, and standard web request details; no device ID, sign-in or usage data.
-
-New versions are downloaded by you from this repository's releases page.
+- **When:** automatically at most once a day, shortly after the app was opened and never during playback. It also asks when you open **Settings → Update app**. There is no pop-up: a found version only shows as a hint at **Settings** and at **Update app**. You can switch the automatic check off under **Settings → Update app**; the check you start there yourself stays available.
+- **Address:** `https://api.github.com/repos/MajorBobAUT/Kastl-Android-TV/releases/latest`; the APK and `SHA256SUMS.txt` are downloaded from the addresses that answer names, which GitHub serves.
+- **Data sent:** standard HTTPS request headers (`User-Agent: Kastl-AndroidTV/<version>`, `Accept`) and, as with any internet request, your IP address. No device identifier, no installation identifier, no credentials and no usage data.
+- **Download and checks:** an APK is downloaded only when you choose **Update**, into the app's private cache. It is handed to Android's package installer only if its **SHA-256 checksum** matches and it is Kastl, not older than the installed version and signed with the same key. Otherwise it is deleted. Android asks you before it installs anything.
+- [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement)
 
 ## 6. Transfer and logs over your home network
 
@@ -72,11 +74,11 @@ Kastl can put Continue Watching entries and rows on your TV's home screen and le
 
 | Permission | Why |
 | --- | --- |
-| Internet, network state | Connect to your sources and the services above |
+| Internet, network state | Connect to your sources, the services above and GitHub for app updates |
 | Wi-Fi state | Show the TV's local address for transfer and logs |
 | Read/write TV guide data | Home screen entries on Android TV |
 | Keep awake | Playback |
-| Install packages | Only for an in-app update that you confirm; not used while the update check finds nothing |
+| Install packages | Hand an update you chose, once checked, to Android's package installer |
 
 ## 9. Deleting your data
 
@@ -104,6 +106,6 @@ E-mail [majorbobdev@gmail.com](mailto:majorbobdev@gmail.com) · [GitHub Issues](
 - **Keine Telemetrie:** Kastl betreibt keine eigenen Server und enthält keine Analyse-, Werbe- oder Absturzberichts-Bibliotheken. An den Entwickler werden keine Daten gesendet.
 - **Lokale Speicherung:** Quellen, Verlauf, Profile, Senderlisten, Programmführer und Einstellungen bleiben auf deinem Gerät. Passwörter, Tokens und API-Schlüssel werden verschlüsselt gespeichert (Android Keystore). Cloud-Backups sind deaktiviert.
 - **Direkte Verbindungen:** Dein Gerät verbindet sich direkt mit deinen Quellen und, nur wenn du sie nutzt, mit TMDB, OMDb, IntroDB, Trakt, Simkl, Plex, dem Speedtest von Cloudflare und Trailer-Apps.
-- **Update-Prüfung:** nur auf Knopfdruck. Version 1.5.0 fragt dabei bei GitHub nach dem (privaten) Quellcode-Projekt, bekommt „nicht gefunden“ und lädt nichts herunter.
+- **App-Updates:** Kastl fragt höchstens einmal am Tag kurz nach dem Öffnen (nie während der Wiedergabe) und wenn du **Einstellungen → App aktualisieren** öffnest bei GitHub nach einer neuen Version (`MajorBobAUT/Kastl-Android-TV`), ohne Anmeldung und ohne Geräte-Kennung; GitHub sieht deine IP-Adresse und die App-Version. Es gibt kein Pop-up, nur einen Hinweis bei den Einstellungen. Die automatische Suche kannst du unter **Einstellungen → App aktualisieren** abschalten. Eine APK wird erst auf deinen Wunsch geladen und nur dann an Androids Paketinstaller übergeben, wenn die **SHA-256-Prüfsumme** stimmt und es Kastl ist, nicht älter als die installierte Version und mit demselben Schlüssel signiert.
 - **Heimnetz-Funktionen:** Übertragung und Log-Server laufen nur bei geöffnetem Bildschirm, mit 6-stelligem Code und unverschlüsselt. Nutze sie nur in einem vertrauenswürdigen Netz.
 - **Daten löschen:** in den Einstellungen, über **Android-Einstellungen → Apps → Kastl → Daten löschen** oder durch Deinstallieren.

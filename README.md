@@ -40,6 +40,7 @@ Kastl is a media player for your TV. It brings your own media servers, IPTV play
 - **Stay in sync:** optional Trakt and Simkl.
 - **Part of your TV:** Continue Watching and search on the Android TV / Google TV home screen.
 - **Easy moving:** backups and transfer over your home network with a QR code.
+- **Easy updating:** new versions install from inside the app.
 - **Two players:** ExoPlayer plays by default. The larger downloads also contain **mpv**, which you can switch on if you need it, for example for elaborately styled subtitles or a format your device cannot play.
 
 ## Requirements
@@ -100,9 +101,15 @@ All APKs are signed with the same key. Its certificate SHA-256 is
 
 ## Update
 
-Kastl 1.5.1 and newer updates itself: open **Settings → Update app**, see what is new and start the update. Android then asks you to confirm the installation. The first time, it may also ask you to allow Kastl to install apps.
+Kastl 1.5.1 and newer updates itself. **Update app** is the first entry in **Settings**:
 
-Kastl looks for a new version at most once a day and only shows a hint. You can switch that off.
+1. Open **Settings → Update app**. Kastl looks for a new version and shows what is new.
+2. Press **Update**. Kastl downloads the same kind of file you installed and checks it.
+3. Confirm Android's installer.
+
+The first time, Kastl needs your permission to install apps: press **Allow**, switch it on for Kastl and come back with **Back**.
+
+Kastl also looks by itself, at most once a day after you open it and never during playback. It shows no pop-up, only a hint at **Settings**. You can switch this off with **Look for updates automatically** on the same page.
 
 **Coming from 1.5.0 or older?** Update by hand once: download the new APK and [install it](#install) over the old one.
 
@@ -186,7 +193,7 @@ Add a TMDB API key under <strong>Settings → Accounts &amp; Metadata</strong>.
 
 ## Privacy
 
-No Kastl account, no ads, no tracking, nothing is sent to the developer. Your sign-ins stay encrypted on your TV. The app connects to your own sources and to the services you use. Details: [PRIVACY.md](PRIVACY.md)
+No Kastl account, no ads, no tracking, nothing is sent to the developer. Your sign-ins stay encrypted on your TV. The app connects to your own sources, to the services you use and, to look for new versions, to GitHub (the automatic check can be switched off). Details: [PRIVACY.md](PRIVACY.md)
 
 ## Support
 

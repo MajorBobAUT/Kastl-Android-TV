@@ -5,9 +5,19 @@ Versions before 1.5.1 are listed for completeness; they are not offered for down
 ## 1.5.1 — first public download
 
 **Updates from inside the app**
-- **Update app** in the settings shows your version, what is new, and installs the update. Android asks you to confirm.
+- **Update app**, the first entry in Settings, shows your version and what is new, and installs the update. Android asks you to confirm.
 - Kastl looks for a new version at most once a day and only shows a hint. You can switch this off.
 - Coming from 1.5.0 or older, install 1.5.1 by hand once. Your data is kept.
+
+**Playback**
+- Jumping in catch-up to a point without data goes back to where it was playing, instead of marking the stream as broken.
+- A server's short placeholder video for a missing file no longer counts as the film or episode: it is not marked watched and the next episode doesn't start.
+
+**Fixes**
+- The next episode no longer shows a full progress bar, and watched ticks on the detail page appear right after playback.
+- Search no longer loses letters typed quickly on a connected keyboard.
+- "M3U playlist" is translated.
+- The privacy, support and problem-report links in the app open public pages.
 
 ## 1.5.0
 

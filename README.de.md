@@ -40,6 +40,7 @@ Kastl ist ein Mediaplayer für deinen Fernseher. Er bringt deine eigenen Mediens
 - **Immer abgeglichen:** optional mit Trakt und Simkl.
 - **Teil deines Fernsehers:** Weiterschauen und Suche auf dem Startbildschirm von Android TV / Google TV.
 - **Leicht umziehen:** Backups und Übertragung im Heimnetz per QR-Code.
+- **Leicht aktualisieren:** Neue Versionen installierst du direkt in der App.
 - **Zwei Player:** Standard ist ExoPlayer. Die größeren Downloads enthalten zusätzlich **mpv**, das du bei Bedarf einschaltest, etwa für aufwendig gestaltete Untertitel oder ein Format, das dein Gerät nicht abspielt.
 
 ## Voraussetzungen
@@ -100,9 +101,15 @@ Alle APKs sind mit demselben Schlüssel signiert. Der SHA-256-Wert des Zertifika
 
 ## Aktualisieren
 
-Kastl ab Version 1.5.1 aktualisiert sich selbst: Öffne **Einstellungen → App aktualisieren**, sieh dir an, was neu ist, und starte das Update. Android fragt dich dann, ob du installieren willst. Beim ersten Mal musst du Kastl vielleicht noch erlauben, Apps zu installieren.
+Kastl ab Version 1.5.1 aktualisiert sich selbst. **App aktualisieren** ist der erste Eintrag in den **Einstellungen**:
 
-Kastl sucht höchstens einmal am Tag nach einer neuen Version und zeigt nur einen Hinweis. Das kannst du ausschalten.
+1. Öffne **Einstellungen → App aktualisieren**. Kastl sucht nach einer neuen Version und zeigt, was neu ist.
+2. Drück **Aktualisieren**. Kastl lädt dieselbe Art von Datei, die du installiert hast, und prüft sie.
+3. Bestätige die Installation im Android-Installer.
+
+Beim ersten Mal braucht Kastl deine Erlaubnis, Apps zu installieren: Drück **Erlauben**, schalte es für Kastl ein und geh mit **Zurück** wieder zurück.
+
+Kastl sucht auch selbst, höchstens einmal am Tag nach dem Öffnen und nie während der Wiedergabe. Es gibt kein Pop-up, nur einen Hinweis bei den **Einstellungen**. Ausschalten kannst du das auf derselben Seite mit **Automatisch nach Updates suchen**.
 
 **Du hast 1.5.0 oder älter?** Dann aktualisiere einmal von Hand: Lade die neue APK und [installiere sie](#installieren) über die alte.
 
@@ -186,7 +193,7 @@ Trage unter <strong>Einstellungen → Konten &amp; Metadaten</strong> einen TMDB
 
 ## Datenschutz
 
-Kein Kastl-Konto, keine Werbung, kein Tracking, nichts geht an den Entwickler. Deine Anmeldedaten bleiben verschlüsselt auf deinem Fernseher. Die App verbindet sich mit deinen Quellen und den Diensten, die du nutzt. Mehr dazu: [PRIVACY.md](PRIVACY.md)
+Kein Kastl-Konto, keine Werbung, kein Tracking, nichts geht an den Entwickler. Deine Anmeldedaten bleiben verschlüsselt auf deinem Fernseher. Die App verbindet sich mit deinen Quellen, den Diensten, die du nutzt, und für neue Versionen mit GitHub (die automatische Suche ist abschaltbar). Mehr dazu: [PRIVACY.md](PRIVACY.md)
 
 ## Hilfe und Kontakt
 

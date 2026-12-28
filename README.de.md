@@ -10,7 +10,7 @@ Kastl ist ein Mediaplayer für deinen Fernseher. Er bringt deine eigenen Mediens
 
 **Kastl liefert keine Inhalte, keine Sender und keine Zugänge.** Du verbindest, was du schon hast.
 
-**[⬇ Neueste Version herunterladen](https://github.com/MajorBobAUT/Kastl-Android-TV/releases/latest)**
+**[⬇ Neueste Version herunterladen](https://github.com/MajorBobAUT/Kastl-Android-TV-pub/releases/latest)**
 
 [Screenshots](#screenshots) · [Funktionen](#was-kastl-kann) · [Voraussetzungen](#voraussetzungen) · [Welche Datei?](#welche-datei-brauche-ich) · [Installieren](#installieren) · [Aktualisieren](#aktualisieren) · [Erste Schritte](#erste-schritte) · [Fernbedienung](#fernbedienung) · [Umziehen](#einrichtung-mitnehmen) · [Hilfe](#probleme-und-fragen)
 
@@ -53,7 +53,7 @@ Kastl ist ein Mediaplayer für deinen Fernseher. Er bringt deine eigenen Mediens
 
 ## Welche Datei brauche ich?
 
-Jedes [Release](https://github.com/MajorBobAUT/Kastl-Android-TV/releases/latest) enthält drei APK-Dateien:
+Jedes [Release](https://github.com/MajorBobAUT/Kastl-Android-TV-pub/releases/latest) enthält drei APK-Dateien:
 
 | Dateiname endet auf | Für | mit mpv |
 | --- | --- | :---: |
@@ -80,7 +80,7 @@ Ein starker Prozessor heißt noch nicht 64-Bit-System. Meldet dein Fernseher, da
 
 **Dann auf beiden**
 
-1. Öffne Downloader und gib `github.com/MajorBobAUT/Kastl-Android-TV/releases/latest` ein.
+1. Öffne Downloader und gib `github.com/MajorBobAUT/Kastl-Android-TV-pub/releases/latest` ein.
 2. Scrolle zu **Assets**, wähle die APK für dein Gerät und bestätige **Installieren**.
 
 Du kannst die APK auch am Computer laden und mit USB-Stick und Dateimanager oder per `adb install -r <Datei>.apk` auf den Fernseher bringen.
@@ -197,7 +197,7 @@ Kein Kastl-Konto, keine Werbung, kein Tracking, nichts geht an den Entwickler. D
 
 ## Hilfe und Kontakt
 
-- Fehler oder Idee: [Issue eröffnen](https://github.com/MajorBobAUT/Kastl-Android-TV/issues/new/choose). **Poste niemals Anmeldedaten, Playlist-Adressen oder Serveradressen.**
+- Fehler oder Idee: [Issue eröffnen](https://github.com/MajorBobAUT/Kastl-Android-TV-pub/issues/new/choose). **Poste niemals Anmeldedaten, Playlist-Adressen oder Serveradressen.**
 - Privates: [majorbobdev@gmail.com](mailto:majorbobdev@gmail.com)
 
 ## Versionen und Lizenzen

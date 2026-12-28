@@ -10,7 +10,7 @@ Kastl is a media player for your TV. It brings your own media servers, IPTV play
 
 **Kastl ships no content, no channels and no accounts.** You connect what you already have.
 
-**[⬇ Download the latest version](https://github.com/MajorBobAUT/Kastl-Android-TV/releases/latest)**
+**[⬇ Download the latest version](https://github.com/MajorBobAUT/Kastl-Android-TV-pub/releases/latest)**
 
 [Screenshots](#screenshots) · [Features](#what-it-can-do) · [Requirements](#requirements) · [Which file?](#which-file-do-i-need) · [Install](#install) · [Update](#update) · [First steps](#first-steps) · [Remote](#remote-control) · [Move your setup](#move-your-setup) · [Help](#problems-and-questions)
 
@@ -53,7 +53,7 @@ Kastl is a media player for your TV. It brings your own media servers, IPTV play
 
 ## Which file do I need?
 
-Each [release](https://github.com/MajorBobAUT/Kastl-Android-TV/releases/latest) has three APK files:
+Each [release](https://github.com/MajorBobAUT/Kastl-Android-TV-pub/releases/latest) has three APK files:
 
 | File name ends in | For | mpv included |
 | --- | --- | :---: |
@@ -80,7 +80,7 @@ A powerful processor does not mean a 64-bit system. If your TV says the app was 
 
 **Then, on both**
 
-1. Open Downloader and enter `github.com/MajorBobAUT/Kastl-Android-TV/releases/latest`
+1. Open Downloader and enter `github.com/MajorBobAUT/Kastl-Android-TV-pub/releases/latest`
 2. Scroll to **Assets**, select the APK for your device and confirm **Install**.
 
 You can also download the APK on a computer and bring it to the TV with a USB stick and a file manager, or with `adb install -r <file>.apk`.
@@ -197,7 +197,7 @@ No Kastl account, no ads, no tracking, nothing is sent to the developer. Your si
 
 ## Support
 
-- Bug or idea: [open an issue](https://github.com/MajorBobAUT/Kastl-Android-TV/issues/new/choose). **Never post logins, playlist URLs or server addresses.**
+- Bug or idea: [open an issue](https://github.com/MajorBobAUT/Kastl-Android-TV-pub/issues/new/choose). **Never post logins, playlist URLs or server addresses.**
 - Private matters: [majorbobdev@gmail.com](mailto:majorbobdev@gmail.com)
 
 ## Versions and licences

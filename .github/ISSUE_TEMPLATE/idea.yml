@@ -1,0 +1,24 @@
+name: Idea / Idee
+description: Suggest an improvement · Schlag eine Verbesserung vor
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public. Never post logins, passwords, API keys, playlist URLs or server addresses.**
+        **Diese Seite ist öffentlich. Poste niemals Anmeldedaten, Passwörter, API-Keys, Playlist-Adressen oder Serveradressen.**
+        English or German is fine · Deutsch oder Englisch.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea · Deine Idee
+      description: What would you like to do, and why? · Was möchtest du tun, und warum?
+    validations:
+      required: true
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Private data · Private Daten
+      options:
+        - label: My text contains no logins, playlist URLs or server addresses. · Mein Text enthält keine Anmeldedaten, Playlist- oder Serveradressen.
+          required: true

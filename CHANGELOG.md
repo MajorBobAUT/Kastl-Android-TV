@@ -1,0 +1,66 @@
+# What's new
+
+Versions before 1.5.0 are listed for completeness; they are not offered for download here.
+
+## 1.5.0 — first public download
+
+**Settings and home screen**
+- Settings are grouped under your profile card, and each entry shows its current value. Rarely needed options moved to "Advanced" pages.
+- Home rows show 10 to 30 titles (you choose) and end in "See All". The header can show new titles or your watchlist.
+- Search also accepts a connected keyboard and the remote's number keys.
+
+**Streams and playback**
+- Filter the stream list by audio language. The choice is remembered and also applies to the next episode.
+- Intro and credits can be skipped for copies picked from the stream list too.
+- Once the credits start, a title counts as watched, however you leave the player.
+- A copy that never played no longer leaves a resume point.
+
+**Live TV**
+- A frozen picture or a channel the provider refuses for a moment is picked up again.
+- Large channel lists open faster and use less memory.
+- The guide follows the channel buttons and also loads for channels far down the list.
+
+**Fixes**
+- A wrong password or unreachable server is explained in your language.
+- Fewer repeated sign-ins at IPTV providers, and a refused password is not sent again on its own.
+- Faster start, and many smaller fixes.
+
+*Includes everything from 1.4.0.*
+
+## 1.4.0 — not released on its own
+
+- ExoPlayer is now the player for everything. mpv is used only if you switch it on.
+- The Live TV preview and full screen share one connection.
+- Kastl picks a copy your device can play before opening it.
+- The remote's focus stays where you were.
+
+## 1.3.0
+
+- Genres and Awards rows on the home screen (with your own TMDB key).
+- Better choice of streams; if a copy fails, the next one starts at the same position.
+- Very large channel lists and programme guides load.
+- A failed refresh keeps your previous channels and guide.
+- Many fixes for playback, sign-in and the remote.
+
+## 1.2.0
+
+- Channel buttons and number keys switch channels in full screen, with a "now and next" banner.
+- YouTube and SmartTube trailers.
+- QR codes for transfer and logs.
+- More reliable playlist and guide updates, and an option to hide providers' divider entries.
+- Added an update check in the settings.
+
+## 1.1.1
+
+- Fixes for programme guide matching, channel names and search, live playback and the guide view.
+- Download for 32-bit devices with mpv.
+
+## 1.1.0
+
+- German and English interface.
+- Optional mpv player with styled subtitles and upscaling.
+- Permanent signing key, so later versions install over earlier ones.
+
+## 1.0.0
+
+- First version: Plex, Jellyfin, Emby, WebDAV, Xtream Codes, M3U and XMLTV; Live TV with guide and multiview; profiles, accent colors, Trakt and Simkl; backup and transfer over the home network.

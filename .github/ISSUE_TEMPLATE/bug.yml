@@ -1,0 +1,51 @@
+name: Bug / Fehler
+description: Something does not work · Etwas funktioniert nicht
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public. Never post logins, passwords, API keys, playlist URLs or server addresses** — also not in screenshots or log files. Please do not attach log files here.
+        **Diese Seite ist öffentlich. Poste niemals Anmeldedaten, Passwörter, API-Keys, Playlist-Adressen oder Serveradressen** — auch nicht in Screenshots oder Protokollen. Bitte hänge hier keine Log-Dateien an.
+        English or German is fine · Deutsch oder Englisch.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens? · Was passiert?
+      description: What did you do, what did you expect? · Was hast du gemacht, was hast du erwartet?
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and Android version · Gerät und Android-Version
+      placeholder: e.g. Fire TV Stick 4K Max, Fire OS 8
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Kastl version and file · Kastl-Version und Datei
+      placeholder: e.g. 1.5.0, compact-universal
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Type of source · Art der Quelle
+      multiple: true
+      options:
+        - Plex
+        - Jellyfin
+        - Emby
+        - WebDAV
+        - Xtream Codes
+        - M3U
+        - None / Keine
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Private data · Private Daten
+      options:
+        - label: My report contains no logins, playlist URLs or server addresses. · Mein Bericht enthält keine Anmeldedaten, Playlist- oder Serveradressen.
+          required: true

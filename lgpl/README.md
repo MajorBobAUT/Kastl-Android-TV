@@ -15,7 +15,7 @@ The script and the JNI bridge are under the [MIT licence](LICENSE).
 
 Each release with libmpv APKs comes with `kastl-native-sources-<version>.tar`: the unmodified upstream source archives of every component built by the script, the script and the bridge. The script downloads the same versions from the upstream projects. No source files are patched; for FFmpeg the script only changes the generated `ffbuild/config.mak`, so that the library names carry no version suffix, which Android requires.
 
-The FFmpeg libraries in version 1.5.1 report their version as `cfe9c8c`. FFmpeg takes that text from the git checkout it happens to be built in; the source is the n9.1 release.
+The FFmpeg libraries in the release APKs report a short commit hash as their version instead of `n9.1`. FFmpeg takes that text from the git checkout it happens to be built in; the source is the n9.1 release.
 
 ## Rebuilding
 

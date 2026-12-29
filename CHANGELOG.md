@@ -2,6 +2,11 @@
 
 Versions before 1.5.1 are listed for completeness; they are not offered for download here.
 
+## 1.7.0
+
+- Ready-made packages: take over sources and API keys prepared for your Kastl Account with one click.
+- Your existing sources stay.
+
 ## 1.6.0
 
 - Optional Kastl Account: your profiles, progress and lists on all your devices.

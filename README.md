@@ -169,6 +169,8 @@ Kastl works fully without an account. With one, your profiles, watch progress, w
 
 Sources, sign-ins and settings are only synced after you set a **sync passphrase**, and are then end-to-end encrypted. Keep the passphrase and the recovery key: nobody can restore them for you. History, lists, profiles and profile photos are **not** end-to-end encrypted. You can delete the account in the app. Details: [PRIVACY.md](PRIVACY.md)
 
+**Ready-made packages:** if someone set up a package with sources and API keys for your account, you see it there and take it over with one click; your existing sources stay. Until then it is stored on the server **without** end-to-end encryption (see [PRIVACY.md](PRIVACY.md)).
+
 ## Which devices?
 
 - **Google TV / Android TV** with Android 8 or newer.

@@ -169,6 +169,8 @@ Kastl funktioniert vollständig ohne Konto. Mit Konto sind Profile, Fortschritt,
 
 Quellen, Anmeldedaten und Einstellungen werden erst abgeglichen, wenn du eine **Sync-Passphrase** festlegst, und sind dann Ende-zu-Ende verschlüsselt. Bewahre Passphrase und Wiederherstellungsschlüssel auf: Niemand kann sie für dich wiederherstellen. Verlauf, Listen, Profile und Profilbilder sind **nicht** Ende-zu-Ende verschlüsselt. Das Konto kannst du in der App löschen. Mehr dazu: [PRIVACY.md](PRIVACY.md)
 
+**Fertige Pakete:** Wurde für dein Konto ein Paket mit Quellen und API-Schlüsseln bereitgestellt, siehst du es dort und übernimmst es mit einem Klick; vorhandene Quellen bleiben. Bis dahin liegt es **ohne** Ende-zu-Ende-Verschlüsselung auf dem Server (siehe [PRIVACY.md](PRIVACY.md)).
+
 ## Welche Geräte?
 
 - **Google TV / Android TV** ab Android 8.

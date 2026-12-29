@@ -53,7 +53,7 @@ Kastl ist ein Mediaplayer für deinen Fernseher. Er bringt deine eigenen Mediens
 
 ## Welche Datei brauche ich?
 
-Jedes [Release](https://github.com/MajorBobAUT/Kastl-Android-TV-pub/releases/latest) enthält drei APK-Dateien:
+Jedes [Release](https://github.com/MajorBobAUT/Kastl-Android-TV-pub/releases/latest) enthält drei APK-Dateien (`kastl.apk` ist eine Kopie der ersten, für den Downloader-Code):
 
 | Dateiname endet auf | Für | mit mpv |
 | --- | --- | :---: |
@@ -80,8 +80,10 @@ Ein starker Prozessor heißt noch nicht 64-Bit-System. Meldet dein Fernseher, da
 
 **Dann auf beiden**
 
-1. Öffne Downloader und gib `github.com/MajorBobAUT/Kastl-Android-TV-pub/releases/latest` ein.
-2. Scrolle zu **Assets**, wähle die APK für dein Gerät und bestätige **Installieren**.
+1. Öffne Downloader und tippe den Code **6200819** in das Adressfeld ein.
+2. Der Download startet. Bestätige **Installieren**.
+
+Der Code lädt immer die neueste kleine Version (`compact-universal`), die auf allen unterstützten Geräten läuft. Willst du die größere mpv-Version oder geht der Code bei dir nicht, gib stattdessen `github.com/MajorBobAUT/Kastl-Android-TV-pub/releases/latest` ein, scrolle zu **Assets** und wähle die APK für dein Gerät.
 
 Du kannst die APK auch am Computer laden und mit USB-Stick und Dateimanager oder per `adb install -r <Datei>.apk` auf den Fernseher bringen.
 
@@ -94,6 +96,8 @@ shasum -a 256 kastl-tv-*.apk              # macOS
 sha256sum kastl-tv-*.apk                  # Linux
 certutil -hashfile <Datei>.apk SHA256     # Windows
 ```
+
+`kastl.apk` (das lädt der Code) ist dieselbe Datei wie `...-compact-universal.apk`: Vergleiche ihren Wert mit dieser Zeile.
 
 Alle APKs sind mit demselben Schlüssel signiert. Der SHA-256-Wert des Zertifikats ist
 `7dcbd67cf508197348905bc24950456e99e50e3fdac712008f0710dcfb6807b2`

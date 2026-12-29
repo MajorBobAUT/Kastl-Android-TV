@@ -53,7 +53,7 @@ Kastl is a media player for your TV. It brings your own media servers, IPTV play
 
 ## Which file do I need?
 
-Each [release](https://github.com/MajorBobAUT/Kastl-Android-TV-pub/releases/latest) has three APK files:
+Each [release](https://github.com/MajorBobAUT/Kastl-Android-TV-pub/releases/latest) has three APK files (`kastl.apk` is a copy of the first one, for the Downloader code):
 
 | File name ends in | For | mpv included |
 | --- | --- | :---: |
@@ -80,8 +80,10 @@ A powerful processor does not mean a 64-bit system. If your TV says the app was 
 
 **Then, on both**
 
-1. Open Downloader and enter `github.com/MajorBobAUT/Kastl-Android-TV-pub/releases/latest`
-2. Scroll to **Assets**, select the APK for your device and confirm **Install**.
+1. Open Downloader and type the code **6200819** into the address field.
+2. The download starts. Confirm **Install**.
+
+The code always loads the latest small version (`compact-universal`), which runs on every supported device. If you want the larger mpv version, or the code doesn't work for you, enter `github.com/MajorBobAUT/Kastl-Android-TV-pub/releases/latest` instead, scroll to **Assets** and select the APK for your device.
 
 You can also download the APK on a computer and bring it to the TV with a USB stick and a file manager, or with `adb install -r <file>.apk`.
 
@@ -94,6 +96,8 @@ shasum -a 256 kastl-tv-*.apk              # macOS
 sha256sum kastl-tv-*.apk                  # Linux
 certutil -hashfile <file>.apk SHA256      # Windows
 ```
+
+`kastl.apk` (what the code downloads) is the same file as `...-compact-universal.apk`: compare its value with that line.
 
 All APKs are signed with the same key. Its certificate SHA-256 is
 `7dcbd67cf508197348905bc24950456e99e50e3fdac712008f0710dcfb6807b2`

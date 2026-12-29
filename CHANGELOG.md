@@ -2,6 +2,12 @@
 
 Versions before 1.5.1 are listed for completeness; they are not offered for download here.
 
+## 1.5.2
+
+- Smoother navigation on TVs with weak chips: lighter focus shadows and backgrounds.
+- New setting **Reduce effects** (Settings → Appearance & Language): Auto, On or Off.
+- Auto switches it on for low-memory and 32-bit devices: no shadows, no picture fade-in.
+
 ## 1.5.1 — first public download
 
 **Updates from inside the app**

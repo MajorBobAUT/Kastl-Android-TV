@@ -8,11 +8,11 @@
 
 Kastl ist ein Mediaplayer für deinen Fernseher. Er bringt deine eigenen Medienserver, IPTV-Playlists und Live-TV in einer App zusammen, die du bequem mit der Fernbedienung nutzt.
 
-**Kastl liefert keine Inhalte, keine Sender und keine Zugänge.** Du verbindest, was du schon hast.
+**Kastl liefert keine Inhalte, keine Sender und keine Zugänge zu Diensten.** Du verbindest, was du schon hast.
 
 **[⬇ Neueste Version herunterladen](https://github.com/MajorBobAUT/Kastl-Android-TV-pub/releases/latest)**
 
-[Screenshots](#screenshots) · [Funktionen](#was-kastl-kann) · [Voraussetzungen](#voraussetzungen) · [Welche Datei?](#welche-datei-brauche-ich) · [Installieren](#installieren) · [Aktualisieren](#aktualisieren) · [Erste Schritte](#erste-schritte) · [Fernbedienung](#fernbedienung) · [Umziehen](#einrichtung-mitnehmen) · [Hilfe](#probleme-und-fragen)
+[Screenshots](#screenshots) · [Funktionen](#was-kastl-kann) · [Voraussetzungen](#voraussetzungen) · [Welche Datei?](#welche-datei-brauche-ich) · [Installieren](#installieren) · [Aktualisieren](#aktualisieren) · [Erste Schritte](#erste-schritte) · [Fernbedienung](#fernbedienung) · [Konto](#kastl-konto-freiwillig) · [Geräte](#welche-geräte) · [Umziehen](#einrichtung-mitnehmen) · [Hilfe](#probleme-und-fragen)
 
 ## Screenshots
 
@@ -37,7 +37,7 @@ Kastl ist ein Mediaplayer für deinen Fernseher. Er bringt deine eigenen Mediens
 - **Live-TV:** Programmführer, eine Vorschau, die ohne neue Verbindung ins Vollbild wechselt, Programmtasten und Zifferntasten, Favoriten und Ordner, Catch-up (wenn dein Anbieter es unterstützt), bis zu vier Sender gleichzeitig und eigene 24/7-Sender aus deinen Sammlungen.
 - **Suchen** über deine Quellen, mit der Bildschirmtastatur, einer angeschlossenen Tastatur oder den Zifferntasten.
 - **Ganz deins:** Profile, Akzentfarben, Deutsch und Englisch.
-- **Immer abgeglichen:** optional mit Trakt und Simkl.
+- **Immer abgeglichen:** optional mit dem Kastl-Konto zwischen deinen Geräten sowie mit Trakt und Simkl.
 - **Teil deines Fernsehers:** Weiterschauen und Suche auf dem Startbildschirm von Android TV / Google TV.
 - **Leicht umziehen:** Backups und Übertragung im Heimnetz per QR-Code.
 - **Leicht aktualisieren:** Neue Versionen installierst du direkt in der App.
@@ -163,7 +163,34 @@ Kastl verwendet dasselbe Backup-Format wie Kastl auf Apple-Geräten. Beide Gerä
 
 Ein vom Fernseher heruntergeladenes Backup enthält **keine Passwörter, API-Keys oder Playlist-Adressen**, die gibst du also neu ein. Ein Backup, das sie enthält, ist reiner Text: Behalte es für dich und lösch es danach.
 
+## Kastl-Konto (freiwillig)
+
+Kastl funktioniert vollständig ohne Konto. Mit Konto sind Profile, Fortschritt, Merkliste und Favoriten auf deinen Geräten gleich. Du richtest es unter **Einstellungen → Kastl-Konto** ein, am Fernseher mit E-Mail oder indem du einen Code auf einem Gerät bestätigst, auf dem du schon angemeldet bist.
+
+Quellen, Anmeldedaten und Einstellungen werden erst abgeglichen, wenn du eine **Sync-Passphrase** festlegst, und sind dann Ende-zu-Ende verschlüsselt. Bewahre Passphrase und Wiederherstellungsschlüssel auf: Niemand kann sie für dich wiederherstellen. Verlauf, Listen, Profile und Profilbilder sind **nicht** Ende-zu-Ende verschlüsselt. Das Konto kannst du in der App löschen. Mehr dazu: [PRIVACY.md](PRIVACY.md)
+
+## Welche Geräte?
+
+- **Google TV / Android TV** ab Android 8.
+- **Fire TV** mit Fire OS 7 oder 8, zum Beispiel Stick 4K Max, Stick 4K (2023), Stick HD (2024), Stick 3. Gen., Stick Lite, Cube 2. und 3. Gen.
+- **Zu alt:** Fire OS 5 und 6, zum Beispiel der **erste Stick 4K (2018)**, Stick 2. Gen. und viele Fire-TV-Fernseher von 2017–2019.
+- **Geht nicht:** Vega OS, also Stick 4K Select, Stick HD (2026) und Stick 4K 3. Gen. (2026).
+
+Dein Modell findest du unter **Einstellungen → Mein Fire TV → Info**. Die Liste richtet sich nach Amazons Systemversionen; **auf echter Fire-TV-Hardware wurde Kastl noch nicht ausprobiert**.
+
 ## Probleme und Fragen
+
+<details>
+<summary><strong>Kastl startet nicht</strong></summary>
+
+Nach wiederholt gescheiterten Starts zeigt Kastl einen Rettungsbildschirm. Probier der Reihe nach: <strong>Erneut starten</strong>, <strong>Ohne automatisches Laden starten</strong>, <strong>Zwischenspeicher und Senderdaten zurücksetzen</strong> (Quellen, Verlauf und Einstellungen bleiben). <strong>Alles zurücksetzen</strong> löscht alle Daten. <strong>Fehlertext anzeigen</strong> hilft beim Melden.
+</details>
+
+<details>
+<summary><strong>Ein Problem melden (Tester)</strong></summary>
+
+<a href="https://github.com/MajorBobAUT/Kastl-Android-TV-pub/issues/new/choose">Eröffne ein Issue</a> oder schreib eine E-Mail: Gerät und Kastl-Version, was du getan hast und was passiert ist. Ein Protokoll hilft: <strong>Einstellungen → Hilfe &amp; Info → Detaillierte Protokollierung &amp; Log-Server</strong>, Protokollierung einschalten, das Problem wiederholen, dann <strong>Protokolle im Netzwerk senden</strong>. <strong>Lies das Protokoll, bevor du es weitergibst</strong>, und entferne Serveradressen, Titel und anderes Private. Stelle nichts Privates öffentlich ein.
+</details>
 
 <details>
 <summary><strong>„App wurde nicht installiert“</strong></summary>
@@ -197,7 +224,7 @@ Trage unter <strong>Einstellungen → Konten &amp; Metadaten</strong> einen TMDB
 
 ## Datenschutz
 
-Kein Kastl-Konto, keine Werbung, kein Tracking, nichts geht an den Entwickler. Deine Anmeldedaten bleiben verschlüsselt auf deinem Fernseher. Die App verbindet sich mit deinen Quellen, den Diensten, die du nutzt, und für neue Versionen mit GitHub (die automatische Suche ist abschaltbar). Mehr dazu: [PRIVACY.md](PRIVACY.md)
+Keine Werbung, kein Tracking. Ohne das freiwillige Kastl-Konto gehen keine persönlichen Daten an den Entwickler. Deine Anmeldedaten werden verschlüsselt gespeichert. Die App verbindet sich mit deinen Quellen, den Diensten, die du nutzt, und für neue Versionen mit GitHub (die automatische Suche ist abschaltbar). Mehr dazu: [PRIVACY.md](PRIVACY.md)
 
 ## Hilfe und Kontakt
 

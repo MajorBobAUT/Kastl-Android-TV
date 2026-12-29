@@ -8,11 +8,11 @@
 
 Kastl is a media player for your TV. It brings your own media servers, IPTV playlists and Live TV together in one app that works with the remote.
 
-**Kastl ships no content, no channels and no accounts.** You connect what you already have.
+**Kastl ships no content, no channels and no sign-ins for any service.** You connect what you already have.
 
 **[⬇ Download the latest version](https://github.com/MajorBobAUT/Kastl-Android-TV-pub/releases/latest)**
 
-[Screenshots](#screenshots) · [Features](#what-it-can-do) · [Requirements](#requirements) · [Which file?](#which-file-do-i-need) · [Install](#install) · [Update](#update) · [First steps](#first-steps) · [Remote](#remote-control) · [Move your setup](#move-your-setup) · [Help](#problems-and-questions)
+[Screenshots](#screenshots) · [Features](#what-it-can-do) · [Requirements](#requirements) · [Which file?](#which-file-do-i-need) · [Install](#install) · [Update](#update) · [First steps](#first-steps) · [Remote](#remote-control) · [Account](#kastl-account-optional) · [Devices](#which-devices) · [Move your setup](#move-your-setup) · [Help](#problems-and-questions)
 
 ## Screenshots
 
@@ -37,7 +37,7 @@ Kastl is a media player for your TV. It brings your own media servers, IPTV play
 - **Live TV:** programme guide, a preview that continues into full screen without reconnecting, channel buttons and number keys, favorites and folders, catch-up (if your provider offers it), up to four channels at once, and your own 24/7 channels made from your collections.
 - **Search** across your sources with the on-screen keyboard, a connected keyboard or the remote's number keys.
 - **Make it yours:** profiles, accent colors, English and German.
-- **Stay in sync:** optional Trakt and Simkl.
+- **Stay in sync:** optional Kastl Account across devices, and Trakt and Simkl.
 - **Part of your TV:** Continue Watching and search on the Android TV / Google TV home screen.
 - **Easy moving:** backups and transfer over your home network with a QR code.
 - **Easy updating:** new versions install from inside the app.
@@ -163,7 +163,34 @@ Kastl uses the same backup format as Kastl on Apple devices. Both devices must b
 
 A backup downloaded from the TV contains **no passwords, API keys or playlist addresses**, so enter those again. A backup that does contain them is plain text: keep it private and delete it when you are done.
 
+## Kastl Account (optional)
+
+Kastl works fully without an account. With one, your profiles, watch progress, watchlist and favorites are the same on your devices. Set it up under **Settings → Kastl Account**, on the TV with e-mail or by confirming a code on a device where you are already signed in.
+
+Sources, sign-ins and settings are only synced after you set a **sync passphrase**, and are then end-to-end encrypted. Keep the passphrase and the recovery key: nobody can restore them for you. History, lists, profiles and profile photos are **not** end-to-end encrypted. You can delete the account in the app. Details: [PRIVACY.md](PRIVACY.md)
+
+## Which devices?
+
+- **Google TV / Android TV** with Android 8 or newer.
+- **Fire TV** with Fire OS 7 or 8, for example Stick 4K Max, Stick 4K (2023), Stick HD (2024), Stick 3rd gen., Stick Lite, Cube 2nd and 3rd gen.
+- **Too old:** Fire OS 5 and 6, for example the **first Stick 4K (2018)**, Stick 2nd gen. and many Fire TV sets from 2017–2019.
+- **Not possible:** Vega OS, that is Stick 4K Select, Stick HD (2026) and Stick 4K 3rd gen. (2026).
+
+Find your model under **Settings → My Fire TV → About**. This list follows Amazon's system versions; Kastl has **not been tried on real Fire TV hardware** yet.
+
 ## Problems and questions
+
+<details>
+<summary><strong>Kastl doesn't start</strong></summary>
+
+After repeated failed starts Kastl shows a rescue screen. Try in this order: <strong>Start again</strong>, <strong>Start without automatic loading</strong>, <strong>Clear cache and channel data</strong> (sources, history and settings stay). <strong>Reset everything</strong> deletes all data. <strong>Show error text</strong> helps when you report the problem.
+</details>
+
+<details>
+<summary><strong>Reporting a problem (testers)</strong></summary>
+
+<a href="https://github.com/MajorBobAUT/Kastl-Android-TV-pub/issues/new/choose">Open an issue</a> or write an e-mail: your device and Kastl version, what you did and what happened. A log helps: <strong>Settings → Help &amp; Info → Detailed Logging &amp; Network Log Server</strong>, switch logging on, repeat the problem, then <strong>Send logs over the network</strong>. <strong>Read the log before you share it</strong> and remove server addresses, titles or anything else private. Don't post private data publicly.
+</details>
 
 <details>
 <summary><strong>"App not installed"</strong></summary>
@@ -197,7 +224,7 @@ Add a TMDB API key under <strong>Settings → Accounts &amp; Metadata</strong>.
 
 ## Privacy
 
-No Kastl account, no ads, no tracking, nothing is sent to the developer. Your sign-ins stay encrypted on your TV. The app connects to your own sources, to the services you use and, to look for new versions, to GitHub (the automatic check can be switched off). Details: [PRIVACY.md](PRIVACY.md)
+No ads, no tracking. Without the optional Kastl Account, no personal data goes to the developer. Your sign-ins are stored encrypted. The app connects to your own sources, to the services you use and, to look for new versions, to GitHub (the automatic check can be switched off). Details: [PRIVACY.md](PRIVACY.md)
 
 ## Support
 

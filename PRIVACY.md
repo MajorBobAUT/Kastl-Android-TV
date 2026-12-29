@@ -1,6 +1,6 @@
 # Privacy Policy — Kastl for Android TV
 
-**Effective date:** December 28, 2026
+**Effective date:** December 29, 2026
 **App:** Kastl for Android TV (`at.kastl.tv`)
 **Developer:** MajorBobAUT
 **Contact:** [majorbobdev@gmail.com](mailto:majorbobdev@gmail.com)
@@ -9,21 +9,42 @@
 
 ## 1. Overview
 
-Kastl is a local-first media player. **The app collects no personal data and sends nothing to the developer.**
+Kastl is a local-first media player. **Without the optional Kastl Account, the app sends no personal data to the developer.**
 
-- **No Kastl servers:** there is no developer-owned cloud, proxy, sync or relay server.
+- **No relay servers:** your media and IPTV traffic never passes through a server of the developer.
 - **No telemetry, analytics or ads:** no analytics, crash-reporting or advertising libraries, and no tracking across apps.
-- **No Kastl account.**
+- **No account needed:** everything works without signing in. The optional account keeps your devices in step (section 2).
 - **Support requests:** if you write an e-mail or open a GitHub issue, the developer receives what you send (for example your e-mail address or GitHub user name and your message) and uses it to answer and to fix problems. Downloads and issues on GitHub are covered by [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement).
 
-## 2. What stays on your device
+## 2. Optional Kastl Account and sync
+
+Signing in is optional. If you never sign in, nothing in this section happens. If you do, the app talks over HTTPS to the developer's project at **Supabase** (sign-in, database and file storage, in the EU, region `eu-west-1`, Ireland). [Supabase privacy policy](https://supabase.com/privacy)
+
+**Sign-in data:** your e-mail address and, if you set one, a password (stored only as a hash), or the identity Google or Apple return if you use them to sign in. Confirmation, sign-in code and password reset e-mails are sent to that address. The server sees your IP address and keeps technical logs.
+
+**Not end-to-end encrypted.** These are protected by per-account access rules, but the developer, who runs the database, can technically read them:
+
+- profiles: name, avatar and **profile photo**
+- watch progress (including which source and version you last used), watched episodes, watchlist, favorites and learned intro/credits times
+- for the titles in those lists: title, type, year, TMDB/IMDb IDs, description and artwork addresses. Passwords and tokens are removed from the addresses; an address can still show where your server or provider is
+- your device list: device name, platform, app version, a random installation ID and when it was last active
+
+**End-to-end encrypted.** Only after you set a sync passphrase: your sources with addresses, user names, passwords and tokens, playlist and guide addresses, API keys, Trakt/Simkl tokens, app settings, home rows, channel folders, own channels and favorite channels. Your device encrypts them before sending (AES-256-GCM; the key is protected with a key derived from your passphrase by PBKDF2-HMAC-SHA256, 600,000 iterations). The server only holds encrypted data. If you lose both the passphrase and the recovery key, they cannot be recovered.
+
+**Signing in a TV with another device:** the TV shows a code that expires; the server keeps the code, the TV's name and a one-time public key. When you confirm on the other device, it passes the encryption key on in a form only that TV can open.
+
+**On your device:** the session and encryption key are stored encrypted with the Android Keystore. Signing out removes them; your library and settings stay.
+
+**Deleting the account:** **Settings → Kastl Account → Delete account**. This asks the server to delete the account and what is stored for it, and you choose whether to keep or erase the data on the device. You can also use the [account deletion page](https://majorbobaut.github.io/kastl-web/delete-account.html) or write an e-mail. Copies in the provider's backups expire on the provider's schedule. Uninstalling the app does not delete the account.
+
+## 3. What stays on your device
 
 - Sources, profiles, watch history and progress, watchlist, favorites, rows, channel folders, channel lists, programme guide, cached images and metadata, and settings are stored in the app's private storage.
 - Passwords, access tokens, API keys and Trakt/Simkl tokens are encrypted with a key held in the **Android Keystore** (AES-256-GCM).
 - Android cloud backup and device-to-device transfer are switched off for the app.
 - Kastl keeps a limited log on the device to help with troubleshooting. Passwords, tokens, API keys, PINs and signed stream or playlist addresses are removed before anything is written. Logs can still contain server addresses and titles. They are never uploaded automatically.
 
-## 3. Connections to your sources
+## 4. Connections to your sources
 
 Your device connects **directly** to the servers, shares and providers you set up.
 
@@ -34,7 +55,7 @@ Your device connects **directly** to the servers, shares and providers you set u
 
 How your server or provider handles your data is governed by their own rules.
 
-## 4. Optional services
+## 5. Optional services
 
 Kastl contains no API keys. These services are contacted only if you set them up or use the function. Each of them receives your IP address.
 
@@ -45,7 +66,7 @@ Kastl contains no API keys. These services are contacted only if you set them up
 - **Speed test** (only when you start it, under Settings → Streams): downloads test data from Cloudflare (`speed.cloudflare.com`) and can measure a recent stream from your own server. [Cloudflare privacy policy](https://www.cloudflare.com/privacypolicy/)
 - **Trailers:** YouTube trailers open in an installed app such as YouTube or SmartTube, whose privacy policy applies ([Google](https://policies.google.com/privacy)). Trailer files offered by your sources play inside Kastl.
 
-## 5. App updates (GitHub)
+## 6. App updates (GitHub)
 
 Kastl updates itself from this public repository, [`MajorBobAUT/Kastl-Android-TV-pub`](https://github.com/MajorBobAUT/Kastl-Android-TV-pub). It asks GitHub without any sign-in or token.
 
@@ -55,7 +76,7 @@ Kastl updates itself from this public repository, [`MajorBobAUT/Kastl-Android-TV
 - **Download and checks:** an APK is downloaded only when you choose **Update**, into the app's private cache. It is handed to Android's package installer only if its **SHA-256 checksum** matches and it is Kastl, not older than the installed version and signed with the same key. Otherwise it is deleted. Android asks you before it installs anything.
 - [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement)
 
-## 6. Transfer and logs over your home network
+## 7. Transfer and logs over your home network
 
 Both functions run only while their screen is open, only in your local network, and send nothing to external servers. Each shows a QR code and an address, protected by a 6-digit code that changes after 5 wrong attempts and locks after 15.
 
@@ -66,32 +87,33 @@ This local connection is **not encrypted**. Use it only in a network you trust.
 
 **Backup files:** a backup exported with "Include Credentials" contains your passwords and keys as readable text. Treat it like a password list.
 
-## 7. Android TV home screen
+## 8. Android TV home screen
 
 Kastl can put Continue Watching entries and rows on your TV's home screen and lets the system search find titles. This happens on the device; the developer receives nothing.
 
-## 8. Permissions
+## 9. Permissions
 
 | Permission | Why |
 | --- | --- |
-| Internet, network state | Connect to your sources, the services above and GitHub for app updates |
+| Internet, network state | Connect to your sources, the services above, the optional Kastl Account and GitHub for app updates |
 | Wi-Fi state | Show the TV's local address for transfer and logs |
 | Read/write TV guide data | Home screen entries on Android TV |
 | Keep awake | Playback |
 | Install packages | Hand an update you chose, once checked, to Android's package installer |
 
-## 9. Deleting your data
+## 10. Deleting your data
 
+- Kastl Account: see section 2.
 - Remove sources, profiles, history, API keys and Trakt/Simkl connections in **Settings**.
 - **Android settings → Apps → Kastl → Clear cache / Clear data.**
 - Uninstalling the app deletes everything it stored, including in-app backups and keys.
 - Data on your servers and accounts is managed there.
 
-## 10. Children
+## 11. Children
 
-Kastl collects no personal data and runs no servers, so the developer does not knowingly collect information from children.
+Without an account, the developer receives no personal data. The developer does not knowingly collect information from children; don't create an account for a child without a parent's permission.
 
-## 11. Changes and contact
+## 12. Changes and contact
 
 This policy may change when the app changes. Updates appear here with a new effective date.
 
@@ -101,10 +123,14 @@ E-mail [majorbobdev@gmail.com](mailto:majorbobdev@gmail.com) · [GitHub Issues](
 
 ## Datenschutzhinweis (Kurzfassung auf Deutsch)
 
-**Gültig ab:** 28. Dezember 2026 · **App:** Kastl für Android TV (`at.kastl.tv`) · **Entwickler:** MajorBobAUT ([majorbobdev@gmail.com](mailto:majorbobdev@gmail.com))
+**Gültig ab:** 29. Dezember 2026 · **App:** Kastl für Android TV (`at.kastl.tv`) · **Entwickler:** MajorBobAUT ([majorbobdev@gmail.com](mailto:majorbobdev@gmail.com))
 
-- **Keine Telemetrie:** Kastl betreibt keine eigenen Server und enthält keine Analyse-, Werbe- oder Absturzberichts-Bibliotheken. An den Entwickler werden keine Daten gesendet.
-- **Lokale Speicherung:** Quellen, Verlauf, Profile, Senderlisten, Programmführer und Einstellungen bleiben auf deinem Gerät. Passwörter, Tokens und API-Schlüssel werden verschlüsselt gespeichert (Android Keystore). Cloud-Backups sind deaktiviert.
+- **Keine Telemetrie:** Kastl enthält keine Analyse-, Werbe- oder Absturzberichts-Bibliotheken. Medien und IPTV laufen nie über Server des Entwicklers. Ohne Kastl-Konto gehen keine persönlichen Daten an den Entwickler.
+- **Freiwilliges Kastl-Konto (Supabase, EU, Irland):** Gespeichert werden E-Mail-Adresse bzw. Google-/Apple-Anmeldung, Passwort nur als Hash.
+  - **Nicht Ende-zu-Ende verschlüsselt** (der Entwickler kann es technisch lesen): Profile samt Namen und Profilbildern, Wiedergabestand und Verlauf, Merkliste, Favoriten, Intro-/Abspannzeiten, Angaben zu diesen Titeln und eine Geräteliste (Name, Plattform, App-Version, zufällige Kennung, zuletzt aktiv).
+  - **Ende-zu-Ende verschlüsselt** (nur mit Sync-Passphrase): Quellen, Zugangsdaten, API-Schlüssel und Einstellungen. Ohne Passphrase und Wiederherstellungsschlüssel sind sie verloren.
+- **Konto löschen:** in der App unter **Einstellungen → Kastl-Konto → Konto löschen**, über die [Löschseite](https://majorbobaut.github.io/kastl-web/delete-account.html) oder per E-Mail. Kopien in Sicherungen des Anbieters laufen nach dessen Fristen aus.
+- **Lokale Speicherung:** Quellen, Verlauf, Profile, Senderlisten, Programmführer und Einstellungen liegen auf deinem Gerät und verlassen es für Kastl nur mit Konto. Passwörter, Tokens und API-Schlüssel werden verschlüsselt gespeichert (Android Keystore). Cloud-Backups sind deaktiviert.
 - **Direkte Verbindungen:** Dein Gerät verbindet sich direkt mit deinen Quellen und, nur wenn du sie nutzt, mit TMDB, OMDb, IntroDB, Trakt, Simkl, Plex, dem Speedtest von Cloudflare und Trailer-Apps.
 - **App-Updates:** Kastl fragt höchstens einmal am Tag kurz nach dem Öffnen (nie während der Wiedergabe) und wenn du **Einstellungen → App aktualisieren** öffnest bei GitHub nach einer neuen Version (`MajorBobAUT/Kastl-Android-TV-pub`), ohne Anmeldung und ohne Geräte-Kennung; GitHub sieht deine IP-Adresse und die App-Version. Es gibt kein Pop-up, nur einen Hinweis bei den Einstellungen. Die automatische Suche kannst du unter **Einstellungen → App aktualisieren** abschalten. Eine APK wird erst auf deinen Wunsch geladen und nur dann an Androids Paketinstaller übergeben, wenn die **SHA-256-Prüfsumme** stimmt und es Kastl ist, nicht älter als die installierte Version und mit demselben Schlüssel signiert.
 - **Heimnetz-Funktionen:** Übertragung und Log-Server laufen nur bei geöffnetem Bildschirm, mit 6-stelligem Code und unverschlüsselt. Nutze sie nur in einem vertrauenswürdigen Netz.

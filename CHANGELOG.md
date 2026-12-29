@@ -2,6 +2,13 @@
 
 Versions before 1.5.1 are listed for completeness; they are not offered for download here.
 
+## 1.6.0
+
+- Optional Kastl Account: your profiles, progress and lists on all your devices.
+- Sources and settings sync end-to-end encrypted, only with your sync passphrase.
+- Kastl starts again after many kinds of damage, and offers a rescue screen.
+- Many fixes for Live TV, the player, sources and backups.
+
 ## 1.5.2
 
 - Smoother navigation on TVs with weak chips: lighter focus shadows and backgrounds.

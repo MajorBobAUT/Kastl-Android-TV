@@ -7,7 +7,7 @@ Versions before 1.5.1 are listed for completeness; they are not offered for down
 - Ready-made packages: take over sources and API keys prepared for your Kastl Account with one click.
 - Your existing sources stay.
 - TMDB and OMDb keys come as separate packages.
-- The operator can withdraw provided sources and keys; the app then removes them on all devices of that account. Keys you entered yourself stay.
+- The operator can withdraw provided sources and keys; the app then removes them on all devices of that account. Withdrawing TMDB or OMDb removes the key entered there, even your own; keys you enter afterwards stay.
 
 ## 1.6.0
 

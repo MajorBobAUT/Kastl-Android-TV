@@ -1,6 +1,6 @@
 # Privacy Policy — Kastl for Android TV
 
-**Effective date:** December 29, 2026
+**Effective date:** December 30, 2026
 **App:** Kastl for Android TV (`at.kastl.tv`)
 **Developer:** MajorBobAUT
 **Contact:** [majorbobdev@gmail.com](mailto:majorbobdev@gmail.com)
@@ -9,16 +9,18 @@
 
 ## 1. Overview
 
-Kastl is a local-first media player. **Without the optional Kastl Account, the app sends no personal data to the developer.**
+Kastl is a local-first media player. **Without the optional Kastl Account, the app sends no personal data to the developer — with one exception on a TV: the request for a sign-in code (section 2).**
 
 - **No relay servers:** your media and IPTV traffic never passes through a server of the developer.
 - **No telemetry, analytics or ads:** no analytics, crash-reporting or advertising libraries, and no tracking across apps.
-- **No account needed:** everything works without signing in. The optional account keeps your devices in step (section 2).
+- **No account needed:** everything works without signing in (choose **Local Account** on the welcome screen). The optional account keeps your devices in step (section 2).
 - **Support requests:** if you write an e-mail or open a GitHub issue, the developer receives what you send (for example your e-mail address or GitHub user name and your message) and uses it to answer and to fix problems. Downloads and issues on GitHub are covered by [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement).
 
 ## 2. Optional Kastl Account and sync
 
-Signing in is optional. If you never sign in, nothing in this section happens. If you do, the app talks over HTTPS to the developer's project at **Supabase** (sign-in, database and file storage, in the EU, region `eu-west-1`, Ireland). [Supabase privacy policy](https://supabase.com/privacy)
+Signing in is optional. If you never sign in, nothing in this section happens, apart from the TV sign-in code described next. If you do, the app talks over HTTPS to the developer's project at **Supabase** (sign-in, database and file storage, in the EU, region `eu-west-1`, Ireland). [Supabase privacy policy](https://supabase.com/privacy)
+
+**TV sign-in code, before any sign-in:** on a TV, the welcome screen of a new installation and the account page (while signed out) show a code and a QR code. To get one, the TV sends the server its device name (the model), the platform, a one-time public key and the app's public access key, then asks every few seconds whether the code was confirmed. No identifier of you or of the installation and nothing about your sources is sent. The server keeps the code, a hash of the TV's secret for it, the name, platform, public key, state and expiry time. The code is valid for 10 minutes; its record is deleted once it has been expired for more than an hour, the next time any TV asks for a code. As with any request, the server sees your IP address and keeps technical logs. The requests stop when you leave that screen or choose **Local Account**. A phone or tablet sends nothing to the server until you pick a way to sign in.
 
 **Sign-in data:** your e-mail address and, if you set one, a password (stored only as a hash), or the identity Google or Apple return if you use them to sign in. Confirmation, sign-in code and password reset e-mails are sent to that address. The server sees your IP address and keeps technical logs.
 
@@ -35,7 +37,7 @@ Signing in is optional. If you never sign in, nothing in this section happens. I
 
 **Withdrawing:** the developer can take back sources and API keys that were provided to you, also TMDB or OMDb keys from their own packages. Each of your devices on this account removes them the next time it checks. Withdrawing TMDB or OMDb removes the key entered there, even your own; keys you enter afterwards stay. For this the server stores the kind of item, its identifier, a label, the times and who withdrew it, but no sign-ins or keys, until the item is provided again or the account is deleted.
 
-**Signing in a TV with another device:** the TV shows a code that expires; the server keeps the code, the TV's name and a one-time public key. When you confirm on the other device, it passes the encryption key on in a form only that TV can open.
+**Signing in a TV with another device:** when you confirm the code in Kastl on your phone, the phone passes the encryption key on in a form only that TV can open. The QR code opens a web page served by GitHub Pages, where you can sign in and confirm the code without the app; that sends no key.
 
 **On your device:** the session and encryption key are stored encrypted with the Android Keystore. Signing out removes them; your library and settings stay.
 
@@ -115,7 +117,7 @@ Kastl can put Continue Watching entries and rows on your TV's home screen and le
 
 ## 11. Children
 
-Without an account, the developer receives no personal data. The developer does not knowingly collect information from children; don't create an account for a child without a parent's permission.
+Without an account, the developer receives no personal data beyond what the TV sign-in code request in section 2 involves. The developer does not knowingly collect information from children; don't create an account for a child without a parent's permission.
 
 ## 12. Changes and contact
 
@@ -127,9 +129,10 @@ E-mail [majorbobdev@gmail.com](mailto:majorbobdev@gmail.com) · [GitHub Issues](
 
 ## Datenschutzhinweis (Kurzfassung auf Deutsch)
 
-**Gültig ab:** 29. Dezember 2026 · **App:** Kastl für Android TV (`at.kastl.tv`) · **Entwickler:** MajorBobAUT ([majorbobdev@gmail.com](mailto:majorbobdev@gmail.com))
+**Gültig ab:** 30. Dezember 2026 · **App:** Kastl für Android TV (`at.kastl.tv`) · **Entwickler:** MajorBobAUT ([majorbobdev@gmail.com](mailto:majorbobdev@gmail.com))
 
-- **Keine Telemetrie:** Kastl enthält keine Analyse-, Werbe- oder Absturzberichts-Bibliotheken. Medien und IPTV laufen nie über Server des Entwicklers. Ohne Kastl-Konto gehen keine persönlichen Daten an den Entwickler.
+- **Keine Telemetrie:** Kastl enthält keine Analyse-, Werbe- oder Absturzberichts-Bibliotheken. Medien und IPTV laufen nie über Server des Entwicklers. Ohne Kastl-Konto gehen keine persönlichen Daten an den Entwickler – Ausnahme am TV: die Anfrage nach einem Anmeldecode (nächster Punkt).
+- **Anmeldecode am TV (schon vor einer Anmeldung):** Der Willkommens-Bildschirm einer neuen Installation und die Konto-Seite (ohne Anmeldung) zeigen einen Code mit QR-Code. Dafür sendet der TV Gerätenamen (Modell), Plattform, einen Einmal-Schlüssel und den öffentlichen App-Schlüssel an den Server und fragt dann alle paar Sekunden nach, ob der Code bestätigt wurde. Der Server speichert Code, einen Hash des TV-Geheimnisses, Name, Plattform, Schlüssel, Status und Ablaufzeit. Der Code gilt 10 Minuten; der Eintrag wird gelöscht, sobald er mehr als eine Stunde abgelaufen ist und das nächste Mal irgendein TV einen Code anfordert. Der Server sieht wie bei jeder Anfrage die IP-Adresse. Mit **Lokales Konto** oder beim Verlassen des Bildschirms enden die Anfragen. Ein Handy oder Tablet sendet nichts, bevor du eine Anmeldeart wählst.
 - **Freiwilliges Kastl-Konto (Supabase, EU, Irland):** Gespeichert werden E-Mail-Adresse bzw. Google-/Apple-Anmeldung, Passwort nur als Hash.
   - **Nicht Ende-zu-Ende verschlüsselt** (der Entwickler kann es technisch lesen): Profile samt Namen und Profilbildern, Wiedergabestand und Verlauf, Merkliste, Favoriten, Intro-/Abspannzeiten, Angaben zu diesen Titeln und eine Geräteliste (Name, Plattform, App-Version, zufällige Kennung, zuletzt aktiv).
   - **Fertige Pakete:** Der Entwickler kann für dein Konto ein Paket mit Quellen, Zugangsdaten und API-Schlüsseln bereitstellen. Es ist **nicht Ende-zu-Ende verschlüsselt** und für den Entwickler lesbar, bis du es übernimmst oder ablehnst; dann wird der Inhalt auf dem Server gelöscht, ebenso beim Zurückziehen. Übernehmen kannst du es 24 Stunden lang. Der Inhalt eines abgelaufenen Pakets wird erst gelöscht, wenn deine App das nächste Mal nach Paketen fragt. Name, Liste der Quellennamen und Zeitpunkte bleiben, bis das Konto gelöscht wird.

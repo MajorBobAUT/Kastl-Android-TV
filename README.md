@@ -124,7 +124,7 @@ Your sources, sign-ins, favorites and watch progress are kept.
 
 ## First steps
 
-1. Open Kastl and go to **Settings → Sources**. Add your server, share or IPTV login. Plex shows a code you enter at `plex.tv/link`.
+1. A new installation starts with a welcome screen: sign in to a Kastl Account (on a TV by scanning the QR code with your phone) or choose **Local Account**. Then go to **Settings → Sources**. Add your server, share or IPTV login. Plex shows a code you enter at `plex.tv/link`.
 2. Optional: under **Settings → Accounts & Metadata**, add a free [TMDB API key](https://www.themoviedb.org/settings/api) for posters, details and the discovery rows. Trakt and Simkl are set up there too.
 3. Open **Live TV**. A large channel list and its guide can take a while to load the first time.
 4. Change the language under **Settings → Appearance & Language**.
@@ -165,7 +165,7 @@ A backup downloaded from the TV contains **no passwords, API keys or playlist ad
 
 ## Kastl Account (optional)
 
-Kastl works fully without an account. With one, your profiles, watch progress, watchlist and favorites are the same on your devices. Set it up under **Settings → Kastl Account**, on the TV with e-mail or by confirming a code on a device where you are already signed in.
+Kastl works fully without an account. With one, your profiles, watch progress, watchlist and favorites are the same on your devices. Set it up under **Settings → Kastl Account**, on the welcome screen of a new installation or later under that setting: on the TV with e-mail or by confirming the code it shows, in Kastl on your phone or on the web page behind the QR code.
 
 Sources, sign-ins and settings are only synced after you set a **sync passphrase**, and are then end-to-end encrypted. Keep the passphrase and the recovery key: nobody can restore them for you. History, lists, profiles and profile photos are **not** end-to-end encrypted. You can delete the account in the app. Details: [PRIVACY.md](PRIVACY.md)
 
@@ -226,7 +226,7 @@ Add a TMDB API key under <strong>Settings → Accounts &amp; Metadata</strong>.
 
 ## Privacy
 
-No ads, no tracking. Without the optional Kastl Account, no personal data goes to the developer. Your sign-ins are stored encrypted. The app connects to your own sources, to the services you use and, to look for new versions, to GitHub (the automatic check can be switched off). Details: [PRIVACY.md](PRIVACY.md)
+No ads, no tracking. Without the optional Kastl Account, no personal data goes to the developer; the one exception is that a TV requests a sign-in code while it shows the welcome or account screen. Your sign-ins are stored encrypted. The app connects to your own sources, to the services you use and, to look for new versions, to GitHub (the automatic check can be switched off). Details: [PRIVACY.md](PRIVACY.md)
 
 ## Support
 

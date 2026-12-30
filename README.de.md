@@ -124,7 +124,7 @@ Quellen, Anmeldungen, Favoriten und Fortschritt bleiben erhalten.
 
 ## Erste Schritte
 
-1. Öffne Kastl und gehe zu **Einstellungen → Quellen**. Füge deinen Server, deine Freigabe oder deinen IPTV-Zugang hinzu. Plex zeigt dir einen Code, den du auf `plex.tv/link` eingibst.
+1. Eine neue Installation beginnt mit einem Willkommens-Bildschirm: Melde dich bei einem Kastl-Konto an (am TV per QR-Code mit dem Handy) oder wähle **Lokales Konto**. Dann gehe zu **Einstellungen → Quellen**. Füge deinen Server, deine Freigabe oder deinen IPTV-Zugang hinzu. Plex zeigt dir einen Code, den du auf `plex.tv/link` eingibst.
 2. Freiwillig: Unter **Einstellungen → Konten & Metadaten** kannst du einen kostenlosen [TMDB-API-Key](https://www.themoviedb.org/settings/api) für Poster, Infos und Entdecken-Reihen eintragen. Dort richtest du auch Trakt und Simkl ein.
 3. Öffne **Live-TV**. Große Senderlisten samt Programmführer brauchen beim ersten Mal etwas Zeit.
 4. Die Sprache änderst du unter **Einstellungen → Darstellung & Sprache**.
@@ -165,7 +165,7 @@ Ein vom Fernseher heruntergeladenes Backup enthält **keine Passwörter, API-Key
 
 ## Kastl-Konto (freiwillig)
 
-Kastl funktioniert vollständig ohne Konto. Mit Konto sind Profile, Fortschritt, Merkliste und Favoriten auf deinen Geräten gleich. Du richtest es unter **Einstellungen → Kastl-Konto** ein, am Fernseher mit E-Mail oder indem du einen Code auf einem Gerät bestätigst, auf dem du schon angemeldet bist.
+Kastl funktioniert vollständig ohne Konto. Mit Konto sind Profile, Fortschritt, Merkliste und Favoriten auf deinen Geräten gleich. Du richtest es unter **Einstellungen → Kastl-Konto** ein, gleich auf dem Willkommens-Bildschirm einer neuen Installation oder später dort, am Fernseher mit E-Mail oder indem du den angezeigten Code bestätigst: in Kastl auf dem Handy oder auf der Webseite hinter dem QR-Code.
 
 Quellen, Anmeldedaten und Einstellungen werden erst abgeglichen, wenn du eine **Sync-Passphrase** festlegst, und sind dann Ende-zu-Ende verschlüsselt. Bewahre Passphrase und Wiederherstellungsschlüssel auf: Niemand kann sie für dich wiederherstellen. Verlauf, Listen, Profile und Profilbilder sind **nicht** Ende-zu-Ende verschlüsselt. Das Konto kannst du in der App löschen. Mehr dazu: [PRIVACY.md](PRIVACY.md)
 
@@ -226,7 +226,7 @@ Trage unter <strong>Einstellungen → Konten &amp; Metadaten</strong> einen TMDB
 
 ## Datenschutz
 
-Keine Werbung, kein Tracking. Ohne das freiwillige Kastl-Konto gehen keine persönlichen Daten an den Entwickler. Deine Anmeldedaten werden verschlüsselt gespeichert. Die App verbindet sich mit deinen Quellen, den Diensten, die du nutzt, und für neue Versionen mit GitHub (die automatische Suche ist abschaltbar). Mehr dazu: [PRIVACY.md](PRIVACY.md)
+Keine Werbung, kein Tracking. Ohne das freiwillige Kastl-Konto gehen keine persönlichen Daten an den Entwickler; einzige Ausnahme: Ein TV fordert einen Anmeldecode an, solange er den Willkommens- oder Konto-Bildschirm zeigt. Deine Anmeldedaten werden verschlüsselt gespeichert. Die App verbindet sich mit deinen Quellen, den Diensten, die du nutzt, und für neue Versionen mit GitHub (die automatische Suche ist abschaltbar). Mehr dazu: [PRIVACY.md](PRIVACY.md)
 
 ## Hilfe und Kontakt
 

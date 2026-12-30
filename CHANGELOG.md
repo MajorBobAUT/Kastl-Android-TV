@@ -2,6 +2,12 @@
 
 Versions before 1.5.1 are listed for completeness; they are not offered for download here.
 
+## 1.8.0
+
+- New welcome screen after a fresh install: sign in by QR code and code on the TV, or with the sign-in options on a phone or tablet, or choose **Local Account**.
+- Existing installations do not see it.
+- On a TV the welcome screen requests a sign-in code from the server before you sign in (see [PRIVACY.md](PRIVACY.md)).
+
 ## 1.7.0
 
 - Ready-made packages: take over sources and API keys prepared for your Kastl Account with one click.

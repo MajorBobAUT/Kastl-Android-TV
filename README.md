@@ -12,7 +12,7 @@ Kastl is a media player for your TV. It brings your own media servers, IPTV play
 
 **[⬇ Download the latest version](https://github.com/MajorBobAUT/Kastl-Android-TV-pub/releases/latest)**
 
-[Screenshots](#screenshots) · [Features](#what-it-can-do) · [Requirements](#requirements) · [Which file?](#which-file-do-i-need) · [Install](#install) · [Update](#update) · [First steps](#first-steps) · [Remote](#remote-control) · [Account](#kastl-account-optional) · [Devices](#which-devices) · [Move your setup](#move-your-setup) · [Help](#problems-and-questions)
+[Screenshots](#screenshots) · [Features](#what-it-can-do) · [Requirements](#requirements) · [Which file?](#which-file-do-i-need) · [Install](#install) · [Phones](#phones-and-tablets) · [Update](#update) · [First steps](#first-steps) · [Remote](#remote-control) · [Account](#kastl-account-optional) · [Devices](#which-devices) · [Move your setup](#move-your-setup) · [Help](#problems-and-questions)
 
 ## Screenshots
 
@@ -53,7 +53,7 @@ Kastl is a media player for your TV. It brings your own media servers, IPTV play
 
 ## Which file do I need?
 
-Each [release](https://github.com/MajorBobAUT/Kastl-Android-TV-pub/releases/latest) has three APK files (`kastl.apk` is a copy of the first one, for the Downloader code):
+Each [release](https://github.com/MajorBobAUT/Kastl-Android-TV-pub/releases/latest) has three APK files for the TV (`kastl.apk` is a copy of the first one, for the Downloader code):
 
 | File name ends in | For | mpv included |
 | --- | --- | :---: |
@@ -102,6 +102,18 @@ certutil -hashfile <file>.apk SHA256      # Windows
 All APKs are signed with the same key. Its certificate SHA-256 is
 `7dcbd67cf508197348905bc24950456e99e50e3fdac712008f0710dcfb6807b2`
 (`apksigner verify --print-certs <file>.apk` shows it).
+
+## Phones and tablets
+
+Since 1.9.1 there is also **Kastl for phones and tablets**: a separate app next to the TV app, for Android 8 or newer. This is its first version.
+
+- **File:** `kastl-phone-v<version>.apk` on the [latest release](https://github.com/MajorBobAUT/Kastl-Android-TV-pub/releases/latest). The Downloader code and `kastl.apk` remain the TV app.
+- **Install:** download the file on your phone, open it, and allow your browser or file manager to install apps when Android asks.
+- **Your sources, as on the TV:** Plex, Jellyfin, Emby, WebDAV and IPTV, with Home, Search, your library, profiles and the optional Kastl Account, which also signs in a TV.
+- **Live TV** with the programme guide.
+- **Downloads:** save films and episodes from your own media server to watch offline. IPTV cannot be downloaded.
+- **Picture-in-picture**, and playback controls in the notification and on the lock screen.
+- **Update** from inside the app, in its settings. It only takes its own file.
 
 ## Update
 
@@ -169,7 +181,7 @@ Kastl works fully without an account. With one, your profiles, watch progress, w
 
 Sources, sign-ins and settings are only synced after you set a **sync passphrase**, and are then end-to-end encrypted. Keep the passphrase and the recovery key: nobody can restore them for you. History, lists, profiles and profile photos are **not** end-to-end encrypted. You can delete the account in the app. Details: [PRIVACY.md](PRIVACY.md)
 
-**Ready-made packages:** if someone set up a package with sources and API keys for your account, you see it there and take it over with one click; your existing sources stay. Until then it is stored on the server **without** end-to-end encryption (see [PRIVACY.md](PRIVACY.md)).
+**Ready-made packages:** if someone set up a package with sources and API keys for your account, you see it there and take it over with one click; your existing sources stay. Such a package stays on the server **without** end-to-end encryption, also after you have taken it over, until it is withdrawn or you decline it; declining counts for your whole account. While everything it brought is on a device, it is not offered there again; delete one of those sources or keys and it is (see [PRIVACY.md](PRIVACY.md)).
 
 ## Which devices?
 
@@ -236,7 +248,7 @@ No ads, no tracking. Without the optional Kastl Account, no personal data goes t
 ## Versions and licences
 
 - [What's new](CHANGELOG.md)
-- Kastl for Android TV: © 2026, free to use. This repository holds the downloads and information, not the app's source code.
+- Kastl for Android TV and for phones: © 2026, free to use. This repository holds the downloads and information, not the app's source code.
 - Open-source components: [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md). Sources and build instructions for the LGPL libraries: [lgpl/](lgpl/README.md)
 
 Only play content you have the right to watch. Product names mentioned here belong to their owners; Kastl is not affiliated with them.

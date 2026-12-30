@@ -1,8 +1,8 @@
 # Third-party licences
 
-Kastl for Android TV is © 2026 and free to use. It contains the open-source components below. Each keeps its own licence; nothing on this page or elsewhere in this repository limits the rights those licences give you.
+Kastl for Android TV and Kastl for Android (phones and tablets) are © 2026 and free to use. They contain the open-source components below. Each keeps its own licence; nothing on this page or elsewhere in this repository limits the rights those licences give you.
 
-The list describes version 1.5.1.
+The list describes version 1.9.1. The phone app has no `libmpv` download, so the native libraries below are only in the TV app.
 
 ## Native libraries under the LGPL
 
@@ -46,6 +46,7 @@ In all downloads, under the [Apache License 2.0](licenses/Apache-2.0.txt) unless
 | Jetpack Compose (BOM) | 2026.06.01 |
 | AndroidX TV Foundation / TV Material | 1.0.0 / 1.1.0 |
 | AndroidX TvProvider | 1.1.0 |
+| Jetpack Compose Material 3 and Material Icons | as in the Compose BOM |
 | AndroidX Media3 (ExoPlayer) | 1.11.1 |
 | AndroidX Room | 2.8.5 |
 | AndroidX DataStore | 1.2.1 |

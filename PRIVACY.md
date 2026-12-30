@@ -1,7 +1,7 @@
-# Privacy Policy — Kastl for Android TV
+# Privacy Policy — Kastl for Android TV and Android phones
 
-**Effective date:** December 30, 2026
-**App:** Kastl for Android TV (`at.kastl.tv`)
+**Effective date:** December 31, 2026
+**Apps:** Kastl for Android TV (`at.kastl.tv`) and Kastl for Android, the app for phones and tablets (`at.kastl.mobile`; see section 13)
 **Developer:** MajorBobAUT
 **Contact:** [majorbobdev@gmail.com](mailto:majorbobdev@gmail.com)
 
@@ -33,7 +33,7 @@ Signing in is optional. If you never sign in, nothing in this section happens, a
 
 **End-to-end encrypted.** Only after you set a sync passphrase: your sources with addresses, user names, passwords and tokens, playlist and guide addresses, API keys, Trakt/Simkl tokens, app settings, home rows, channel folders, own channels and favorite channels. Your device encrypts them before sending (AES-256-GCM; the key is protected with a key derived from your passphrase by PBKDF2-HMAC-SHA256, 600,000 iterations). The server only holds encrypted data. If you lose both the passphrase and the recovery key, they cannot be recovered.
 
-**Ready-made packages:** the developer can prepare a package with sources, sign-ins and API keys for your account. It is **not end-to-end encrypted**: until you take it over or dismiss it, it is stored readably on the server, and the developer can read it. Taking it over, dismissing or withdrawing it deletes its content there. A package can be taken over for 24 hours; the content of an expired one is deleted the next time your app asks for your packages, so it can stay longer if the app is not opened. Its name, list of source names and dates remain until the account is deleted.
+**Ready-made packages:** the developer can prepare a package with sources, sign-ins and API keys for your account. It is **not end-to-end encrypted**: its contents are stored readably on the server, and the developer can read them. A package has no 24-hour limit: it normally stays on the server without an expiry, **also after you have taken it over**, so that you can take it over again or on another device, until the developer withdraws it or you dismiss it. Dismissing deletes the contents on the server and counts for your whole account, on all devices. A one-time package is deleted as soon as it is taken over, one with an expiry date can no longer be taken over after that date, and deleting your account deletes the packages with it. Its name and list of source names can remain until then. Your device notes which packages it added (their identifiers and what they brought, no sign-ins), so that it does not offer them again while that is still there.
 
 **Withdrawing:** the developer can take back sources and API keys that were provided to you, also TMDB or OMDb keys from their own packages. Each of your devices on this account removes them the next time it checks. Withdrawing TMDB or OMDb removes the key entered there, even your own; keys you enter afterwards stay. For this the server stores the kind of item, its identifier, a label, the times and who withdrew it, but no sign-ins or keys, until the item is provided again or the account is deleted.
 
@@ -125,17 +125,41 @@ This policy may change when the app changes. Updates appear here with a new effe
 
 E-mail [majorbobdev@gmail.com](mailto:majorbobdev@gmail.com) · [GitHub Issues](https://github.com/MajorBobAUT/Kastl-Android-TV-pub/issues)
 
+## 13. Kastl for Android (phones and tablets)
+
+Everything above also applies to the phone app (`at.kastl.mobile`), with these differences:
+
+- **Nothing before you choose.** The phone app shows no sign-in code, so it sends nothing to the developer's server until you pick a way to sign in.
+- **Profile photos.** You pick a picture with Android's photo picker. The app sees only that picture, asks for no storage or camera permission, scales it down and keeps a copy in its private storage. It leaves the device only with an optional Kastl Account (section 2).
+- **Camera.** The app does not use the camera. To sign in a TV you type its code, or scan its QR code with your phone's own camera app.
+- **Downloads.** A movie or episode you save for offline viewing is fetched directly from your own media server (Plex, Jellyfin, Emby, WebDAV); IPTV cannot be downloaded. The file, its subtitles, pictures and title details are kept in the app's private storage, outside any backup, and are not sent anywhere else. What you watch offline is reported to that server once it can be reached again. A download stays until you delete it or uninstall the app, also if you remove its server from Kastl.
+- **Notifications.** Used to show playback controls and the progress of downloads. They are created on the device; no push service is involved. Android 13 and later asks before an app may show notifications.
+- **Sending your setup to a TV.** From **Settings → Backup & Transfer** the phone can send a backup of your setup, with or without sign-ins, straight to a TV on your home network, protected by the code on the TV's screen. Like the other local tools this connection is unencrypted (section 7); use it only on a network you trust.
+- **Sharing the log.** **Settings → Help & Info** hands the redacted error log to Android's share sheet. It goes only where you send it.
+- **Clipboard and autofill.** The app reads the clipboard only when you tap **Paste**. Your password manager can fill in sign-in fields; a recovery key you copy is marked as sensitive.
+- **App updates.** As in section 6, but the phone app takes only its own file from the release (`kastl-phone-…apk`) and names itself `Kastl-Android/<version>`.
+- **No TV integration.** Watch Next, home screen channels and TV search (section 8) do not exist on a phone, and the app does not request their permission.
+
+Permissions of the phone app, besides those in section 9 (it asks for no TV guide access):
+
+| Permission | Why |
+| --- | --- |
+| Foreground service (media playback, data transfer) | Keep sound and downloads going while the app is hidden |
+| Notifications | Playback controls and download progress |
+| Run after restart | Continue downloads that were waiting |
+| Keep awake | Playback and downloads |
+
 ---
 
 ## Datenschutzhinweis (Kurzfassung auf Deutsch)
 
-**Gültig ab:** 30. Dezember 2026 · **App:** Kastl für Android TV (`at.kastl.tv`) · **Entwickler:** MajorBobAUT ([majorbobdev@gmail.com](mailto:majorbobdev@gmail.com))
+**Gültig ab:** 31. Dezember 2026 · **Apps:** Kastl für Android TV (`at.kastl.tv`) und Kastl für Handys und Tablets (`at.kastl.mobile`) · **Entwickler:** MajorBobAUT ([majorbobdev@gmail.com](mailto:majorbobdev@gmail.com))
 
 - **Keine Telemetrie:** Kastl enthält keine Analyse-, Werbe- oder Absturzberichts-Bibliotheken. Medien und IPTV laufen nie über Server des Entwicklers. Ohne Kastl-Konto gehen keine persönlichen Daten an den Entwickler – Ausnahme am TV: die Anfrage nach einem Anmeldecode (nächster Punkt).
 - **Anmeldecode am TV (schon vor einer Anmeldung):** Der Willkommens-Bildschirm einer neuen Installation und die Konto-Seite (ohne Anmeldung) zeigen einen Code mit QR-Code. Dafür sendet der TV Gerätenamen (Modell), Plattform, einen Einmal-Schlüssel und den öffentlichen App-Schlüssel an den Server und fragt dann alle paar Sekunden nach, ob der Code bestätigt wurde. Der Server speichert Code, einen Hash des TV-Geheimnisses, Name, Plattform, Schlüssel, Status und Ablaufzeit. Der Code gilt 10 Minuten; der Eintrag wird gelöscht, sobald er mehr als eine Stunde abgelaufen ist und das nächste Mal irgendein TV einen Code anfordert. Der Server sieht wie bei jeder Anfrage die IP-Adresse. Mit **Lokales Konto** oder beim Verlassen des Bildschirms enden die Anfragen. Ein Handy oder Tablet sendet nichts, bevor du eine Anmeldeart wählst.
 - **Freiwilliges Kastl-Konto (Supabase, EU, Irland):** Gespeichert werden E-Mail-Adresse bzw. Google-/Apple-Anmeldung, Passwort nur als Hash.
   - **Nicht Ende-zu-Ende verschlüsselt** (der Entwickler kann es technisch lesen): Profile samt Namen und Profilbildern, Wiedergabestand und Verlauf, Merkliste, Favoriten, Intro-/Abspannzeiten, Angaben zu diesen Titeln und eine Geräteliste (Name, Plattform, App-Version, zufällige Kennung, zuletzt aktiv).
-  - **Fertige Pakete:** Der Entwickler kann für dein Konto ein Paket mit Quellen, Zugangsdaten und API-Schlüsseln bereitstellen. Es ist **nicht Ende-zu-Ende verschlüsselt** und für den Entwickler lesbar, bis du es übernimmst oder ablehnst; dann wird der Inhalt auf dem Server gelöscht, ebenso beim Zurückziehen. Übernehmen kannst du es 24 Stunden lang. Der Inhalt eines abgelaufenen Pakets wird erst gelöscht, wenn deine App das nächste Mal nach Paketen fragt. Name, Liste der Quellennamen und Zeitpunkte bleiben, bis das Konto gelöscht wird.
+  - **Fertige Pakete:** Der Entwickler kann für dein Konto ein Paket mit Quellen, Zugangsdaten und API-Schlüsseln bereitstellen. Es ist **nicht Ende-zu-Ende verschlüsselt** und für den Entwickler lesbar. Eine 24-Stunden-Frist gibt es nicht: Es bleibt in der Regel ohne Ablauf auf dem Server, **auch nachdem du es übernommen hast**, bis der Entwickler es zurückzieht oder du es ablehnst. Ablehnen löscht den Inhalt und gilt für das ganze Konto. Ein einmaliges Paket wird beim Übernehmen gelöscht, eines mit Ablaufdatum lässt sich danach nicht mehr übernehmen, mit dem Konto werden auch die Pakete gelöscht. Name und Liste der Quellennamen können bis dahin bleiben. Dein Gerät merkt sich, welche Pakete es übernommen hat (ohne Zugangsdaten), um sie nicht erneut anzubieten, solange alles noch da ist.
   - **Entzug:** Der Entwickler kann bereitgestellte Quellen und API-Schlüssel (auch TMDB und OMDb als einzelne Pakete) wieder entziehen. Jedes Gerät mit diesem Konto entfernt sie bei der nächsten Abfrage. Ein Entzug von TMDB oder OMDb entfernt den eingetragenen Schlüssel, auch einen eigenen; danach neu eingetragene bleiben. Der Server speichert dazu Art, Kennung, Bezeichnung, Zeitpunkte und wer entzogen hat, aber keine Zugangsdaten, bis der Eintrag neu bereitgestellt oder das Konto gelöscht wird.
   - **Ende-zu-Ende verschlüsselt** (nur mit Sync-Passphrase): Quellen, Zugangsdaten, API-Schlüssel und Einstellungen. Ohne Passphrase und Wiederherstellungsschlüssel sind sie verloren.
 - **Konto löschen:** in der App unter **Einstellungen → Kastl-Konto → Konto löschen**, über die [Löschseite](https://majorbobaut.github.io/kastl-web/delete-account.html) oder per E-Mail. Kopien in Sicherungen des Anbieters laufen nach dessen Fristen aus.
@@ -144,3 +168,15 @@ E-mail [majorbobdev@gmail.com](mailto:majorbobdev@gmail.com) · [GitHub Issues](
 - **App-Updates:** Kastl fragt höchstens einmal am Tag kurz nach dem Öffnen (nie während der Wiedergabe) und wenn du **Einstellungen → App aktualisieren** öffnest bei GitHub nach einer neuen Version (`MajorBobAUT/Kastl-Android-TV-pub`), ohne Anmeldung und ohne Geräte-Kennung; GitHub sieht deine IP-Adresse und die App-Version. Es gibt kein Pop-up, nur einen Hinweis bei den Einstellungen. Die automatische Suche kannst du unter **Einstellungen → App aktualisieren** abschalten. Eine APK wird erst auf deinen Wunsch geladen und nur dann an Androids Paketinstaller übergeben, wenn die **SHA-256-Prüfsumme** stimmt und es Kastl ist, nicht älter als die installierte Version und mit demselben Schlüssel signiert.
 - **Heimnetz-Funktionen:** Übertragung und Log-Server laufen nur bei geöffnetem Bildschirm, mit 6-stelligem Code und unverschlüsselt. Nutze sie nur in einem vertrauenswürdigen Netz.
 - **Daten löschen:** in den Einstellungen, über **Android-Einstellungen → Apps → Kastl → Daten löschen** oder durch Deinstallieren.
+
+### Handy-App (Kastl for Android)
+
+Alles oben Gesagte gilt auch auf dem Handy, mit diesen Unterschieden:
+
+- **Profilbilder:** Du wählst ein Bild über Androids Fotoauswahl; die App sieht nur dieses Bild, braucht keine Speicher- oder Kameraberechtigung und speichert eine verkleinerte Kopie auf dem Gerät. Es verlässt das Gerät nur mit Kastl-Konto.
+- **Kamera:** Die App nutzt die Kamera nicht. Zum Anmelden eines TV gibst du den Code ein oder scannst den QR-Code mit der Kamera-App des Handys.
+- **Downloads:** Gespeicherte Filme und Folgen kommen direkt von deinem eigenen Medienserver (Plex, Jellyfin, Emby, WebDAV); IPTV lässt sich nicht herunterladen. Datei, Untertitel, Bilder und Angaben zum Titel liegen im privaten Speicher der App, außerhalb jeder Sicherung, und gehen an niemanden sonst. Was du offline ansiehst, wird dem Server gemeldet, sobald er wieder erreichbar ist. Ein Download bleibt, bis du ihn löschst oder die App deinstallierst – auch wenn du den Server aus Kastl entfernst.
+- **Benachrichtigungen:** Für die Wiedergabesteuerung und den Fortschritt von Downloads, erzeugt auf dem Gerät, ohne Push-Dienst. Ab Android 13 fragt Android vorher um Erlaubnis.
+- **An den TV senden:** Das Handy kann eine Sicherung deiner Einrichtung (mit oder ohne Zugangsdaten) direkt an einen TV im Heimnetz schicken, geschützt durch den Code am TV. Die Verbindung ist unverschlüsselt; nutze sie nur in einem Netz, dem du vertraust.
+- **Protokoll teilen, Zwischenablage:** Das bereinigte Fehlerprotokoll geht nur dorthin, wohin du es teilst. Die Zwischenablage wird nur beim Tippen auf **Einfügen** gelesen.
+- **Updates:** Die Handy-App lädt nur ihre eigene Datei aus der Veröffentlichung (`kastl-phone-…apk`).

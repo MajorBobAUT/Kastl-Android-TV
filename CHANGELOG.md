@@ -2,6 +2,15 @@
 
 Versions before 1.5.1 are listed for completeness; they are not offered for download here.
 
+## 1.9.1
+
+Everything new since 1.8.0 (1.9.0 was never published).
+
+- **New: Kastl for phones and tablets** (`kastl-phone-v1.9.1.apk`), a separate app next to the TV app, for Android 8 or newer: your own sources, Home, Search, library, Live TV, picture-in-picture, downloads from your own media server (not IPTV), the optional Kastl Account and signing in a TV. This is its first version.
+- Packages prepared for your account are no longer reported again and again: while everything they brought is on the device, they stay hidden. Delete one of those sources or keys and the package is offered again. A package you took over before shows up once more after this update.
+- The recovery key of a new sync passphrase is shown again if the app was closed before you confirmed it.
+- A WebDAV file named like `Film (2020)` keeps its full title.
+
 ## 1.8.0
 
 - New welcome screen after a fresh install: sign in by QR code and code on the TV, or with the sign-in options on a phone or tablet, or choose **Local Account**.

@@ -2,6 +2,17 @@
 
 Versions before 1.5.1 are listed for completeness; they are not offered for download here.
 
+## 1.9.3
+
+Everything new since 1.9.1 (1.9.2 was never published).
+
+- **New default rows on Home** for new installations: Continue Watching, Watchlist, Genres, Awards and Trending and Popular movies and series are on, in this order. Favorites, Top Rated and all rows from your sources are off. Switch them on under **Settings → Home & Navigation** (phone: **Settings → Home**).
+- Existing installations keep their rows, switches and order. Only rows added from now on, for a new source or library, come switched off.
+- **Restore Default Rows** now asks first and then really restores the defaults: Kastl's and TMDB's rows come back in the default order with their default switches and names, all other rows follow, switched off. If you want the new default view after updating, use this button. Your own order, switches and row names are lost, with the Kastl Account sync on also on your other devices.
+- A source without any visible row no longer leaves Home looking empty: it says that rows are still switched off and leads to the setting.
+- Removing a TMDB key and entering it again leaves your rows as they were.
+- Settings, sources and Home rows changed while the Kastl Account sync runs are no longer lost or reverted.
+
 ## 1.9.1
 
 Everything new since 1.8.0 (1.9.0 was never published).

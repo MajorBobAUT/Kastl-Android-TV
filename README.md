@@ -31,7 +31,7 @@ Kastl is a media player for your TV. It brings your own media servers, IPTV play
 ## What it can do
 
 - **All your sources in one place:** Plex, Jellyfin, Emby and WebDAV, plus IPTV via Xtream Codes or M3U playlists with an XMLTV programme guide.
-- **A tidy home screen:** Continue Watching, your watchlist and favorites, rows with "See All". With your own free TMDB key you also get posters, details, trailers and rows for trends, genres and film and series awards.
+- **A tidy home screen:** Continue Watching, your watchlist and favorites, rows with "See All". With your own free TMDB key you also get posters, details, trailers and rows for trends, genres and film and series awards. Rows from your sources, favorites and top rated start switched off; you switch them on under **Settings → Home & Navigation** (phone: **Settings → Home**).
 - **Pick the right stream:** choose between copies of a title and filter them by audio language. Kastl remembers the language and tries copies your device can play first.
 - **Skip intro and credits:** uses the markers of your Jellyfin, Emby or Plex server, or the optional IntroDB service. Once the credits start, the title counts as watched.
 - **Live TV:** programme guide, a preview that continues into full screen without reconnecting, channel buttons and number keys, favorites and folders, catch-up (if your provider offers it), up to four channels at once, and your own 24/7 channels made from your collections.

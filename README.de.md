@@ -33,6 +33,7 @@ Kastl ist ein Mediaplayer für deinen Fernseher. Er bringt deine eigenen Mediens
 - **Alle Quellen an einem Ort:** Plex, Jellyfin, Emby und WebDAV, dazu IPTV über Xtream Codes oder M3U-Playlists mit XMLTV-Programmführer.
 - **Eine aufgeräumte Startseite:** Weiterschauen, Watchlist und Favoriten, Reihen mit „Alle anzeigen“. Mit deinem eigenen kostenlosen TMDB-Key bekommst du außerdem Poster, Infos, Trailer sowie Reihen für Trends, Genres und Film- und Serienpreise. Reihen deiner Quellen, Favoriten und Bestbewertete sind anfangs aus; du schaltest sie unter **Einstellungen → Start & Navigation** ein (Handy: **Einstellungen → Startseite**).
 - **Den passenden Stream wählen:** Du suchst dir eine Fassung aus und filterst nach Tonsprache. Kastl merkt sich die Sprache und probiert zuerst, was dein Gerät abspielen kann.
+- **Keine Spoiler:** Auf Wunsch zeigen Folgen, die du weder gesehen noch angefangen hast, ein unscharfes Bild und keinen Text.
 - **Vorspann und Abspann überspringen:** mit den Markierungen deines Jellyfin-, Emby- oder Plex-Servers oder dem optionalen Dienst IntroDB. Sobald der Abspann beginnt, gilt der Titel als gesehen.
 - **Live-TV:** Programmführer, eine Vorschau, die ohne neue Verbindung ins Vollbild wechselt, Programmtasten und Zifferntasten, Favoriten und Ordner, Catch-up (wenn dein Anbieter es unterstützt), bis zu vier Sender gleichzeitig und eigene 24/7-Sender aus deinen Sammlungen.
 - **Suchen** über deine Quellen, mit der Bildschirmtastatur, einer angeschlossenen Tastatur oder den Zifferntasten.

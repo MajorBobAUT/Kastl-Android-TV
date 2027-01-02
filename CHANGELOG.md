@@ -2,6 +2,12 @@
 
 Versions before 1.5.1 are listed for completeness; they are not offered for download here.
 
+## 1.9.4
+
+- **New: spoiler protection for series**, off by default. One switch blurs the pictures of episodes you have neither watched nor started, the other hides their descriptions. Switch them on under **Settings → Appearance & Language**. On Android TV's home screen such an episode shows the series' picture and description instead.
+- A watchlist entry, favorite or "watched" mark you change while the Kastl Account sync runs is no longer brought back or lost.
+- A TMDB key that TMDB rejects is now named as such, with a button that leads to the key. Before, the message pointed to your sources.
+
 ## 1.9.3
 
 Everything new since 1.9.1 (1.9.2 was never published).
